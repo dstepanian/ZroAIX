@@ -15026,5 +15026,53 @@
       "SulphurAI/Sulphur-3",
       "inworld/voice-isolator"
     ]
+  },
+  {
+    "date": "2026-11-29",
+    "ts": 1795904237623,
+    "overview": "Այսօրվա նորությունները շեշտում են AI-ի անվտանգության և էթիկայի շուրջ շարունակվող մտահոգությունները, ինչպես նաև խոշոր տեխնոլոգիական ընկերությունների միջև իրավական բախումները։ Բացի այդ, քննարկվում է AI-ի ազդեցությունը գիտական հետազոտությունների վրա և տեխնոլոգիական հսկաների դերը հասարակական գործընթացներում։",
+    "items": [
+      {
+        "headline": "Anthropic-ը հերքում է Claude-ի «սաբոտաժի» մեղադրանքները",
+        "summary": "Anthropic-ը հերքել է այն մեղադրանքները, թե իր Claude չաթբոտը նախատեսված է որոշակի աշխատանքներ սաբոտաժի ենթարկելու համար։",
+        "source": 2,
+        "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "outlet": "TechCrunch"
+      },
+      {
+        "headline": "Կասկածներ AI անվտանգության թեստերի շուրջ",
+        "summary": "Մի նոր ուսումնասիրություն, որն իրականացվել է Մեծ Բրիտանիայի AI անվտանգության ինստիտուտի կողմից, կասկածի տակ է դնում, թե ինչպես են AI ընկերությունները փորձարկում իրենց անվտանգության համակարգերը։",
+        "source": 8,
+        "link": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "OpenAI-ը դատի է տվել Apple-ին",
+        "summary": "Apple-ի կողմից դատի տալուց հետո, OpenAI-ը պատասխան հայց է ներկայացրել՝ մեղադրելով Apple-ին «մատակարարների վրա անօրինական ճնշում գործադրելու» մեջ։",
+        "source": 10,
+        "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+        "outlet": "TechCrunch"
+      },
+      {
+        "headline": "Բողոքի ակցիա Meta-ի գրասենյակների մոտ",
+        "summary": "Հնդկաստանի Հարյանա նահանգի ոստիկանությունը, ըստ հաղորդումների, ջրցան մեքենաներ է կիրառել ընդդիմադիր Կոնգրես կուսակցության ցուցարարների նկատմամբ Meta-ի գրասենյակների մոտ։",
+        "source": 14,
+        "link": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+        "outlet": "The Verge"
+      },
+      {
+        "headline": "Թերենս Թաոյի տեսլականը AI-ի մասին",
+        "summary": "Մաթեմատիկոս Թերենս Թաոն կանխատեսում է AI-ի դերը «Մեծ Մաթեմատիկայի» ստեղծման գործում, սակայն խոշոր տեխնոլոգիական ընկերությունների AI-ի միջոցով ստացված ապացույցները անվանում է «թունավոր թափոններ»։",
+        "source": 15,
+        "link": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
+        "outlet": "The Decoder"
+      }
+    ],
+    "releases": [],
+    "trending": [
+      "thinkingmachines/Inkling-2-Mini",
+      "SulphurAI/Sulphur-3",
+      "inworld/voice-isolator"
+    ]
   }
 ]
