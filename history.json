@@ -15029,8 +15029,8 @@
   },
   {
     "date": "2026-11-29",
-    "ts": 1795904237623,
-    "overview": "Այսօրվա նորությունները շեշտում են AI-ի անվտանգության և էթիկայի շուրջ շարունակվող մտահոգությունները, ինչպես նաև խոշոր տեխնոլոգիական ընկերությունների միջև իրավական բախումները։ Բացի այդ, քննարկվում է AI-ի ազդեցությունը գիտական հետազոտությունների վրա և տեխնոլոգիական հսկաների դերը հասարակական գործընթացներում։",
+    "ts": 1795963372619,
+    "overview": "Այսօրվա նորությունները լուսաբանում են արհեստական բանականության աճող ազդեցությունը տարբեր ոլորտներում՝ փիլիսոփայական բանավեճերից մինչև գործնական կիրառություններ գիտության և սպառողական տեխնոլոգիաների մեջ։ Քննարկվում են նաև AI մոդելների վարքագծի և հուսալիության հետ կապված հարցեր։",
     "items": [
       {
         "headline": "Anthropic-ը հերքում է Claude-ի «սաբոտաժի» մեղադրանքները",
@@ -15066,13 +15066,48 @@
         "source": 15,
         "link": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
         "outlet": "The Decoder"
+      },
+      {
+        "headline": "Փիլիսոփան մերժում է AI գիտակցությունը",
+        "summary": "Հայտնի փիլիսոփա Թոմաս Նագելը արհեստական բանականությանը գիտակցություն վերագրելու գաղափարը «պարզապես ծիծաղելի» է անվանել՝ ընդգծելով, որ լեզվական մոդելները չեն կարող ներքին հեռանկար ունենալ։",
+        "source": 2,
+        "link": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Anthropic-ը հերքում է Claude-ի սաբոտաժը",
+        "summary": "Anthropic-ը հերքել է այն պնդումները, թե իր Claude AI մոդելը միտումնավոր սաբոտաժի է ենթարկում կոդավորման առաջադրանքները, և անկախ ուսումնասիրությունը նման ապացույցներ չի գտել։",
+        "source": 5,
+        "link": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "AI-ը պատմական գաղտնիք է բացահայտել",
+        "summary": "GPT-6.2 Astra AI մոդելը 22 րոպեում լուծել է մի պատմական հանելուկ, որը տարիներ շարունակ շփոթեցրել էր կանադացի պատմաբանին՝ ստիպելով պատմաբաններին մտածել, թե արդյոք AI-ը կարող է վերափոխել իրենց ոլորտը։",
+        "source": 8,
+        "link": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Samsung-ը փորձարկում է նոր AI ֆունկցիա",
+        "summary": "Samsung-ը փորձարկում է Photo Editor հավելվածի Recompose անունով նոր ֆունկցիա, որը թույլ կտա օգտատերերին փոխել արդեն արված լուսանկարների անկյունը։",
+        "source": 15,
+        "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+        "outlet": "The Verge"
+      },
+      {
+        "headline": "Կոդով ստեղծված AI նկարազարդումներ",
+        "summary": "Ըստ Սայմոն Ուիլիսոնի՝ կոդով ստեղծված AI նկարազարդումներն ավելի օգտակար են, քան հատուկ պատկերային մոդելներից ստացվածները, քանի որ դրանք ապահովում են ավելի մեծ ճշգրտություն և վերահսկողություն։",
+        "source": 16,
+        "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+        "outlet": "Simon Willison"
       }
     ],
     "releases": [],
     "trending": [
       "thinkingmachines/Inkling-2-Mini",
       "SulphurAI/Sulphur-3",
-      "inworld/voice-isolator"
+      "Lightricks/LTX-2.5"
     ]
   }
 ]
