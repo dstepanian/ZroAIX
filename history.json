@@ -15112,8 +15112,8 @@
   },
   {
     "date": "2026-11-30",
-    "ts": 1795990840887,
-    "overview": "Այսօրվա նորությունները ընդգծում են AI-ի հնարավորությունների զգալի զարգացումները՝ գաղտնագրության հնարավոր բեկումներից մինչև էլեկտրոնային առևտրի և գիտական հայտնագործությունների գործնական կիրառություններ։ Այն նաև անդրադառնում է տեխնոլոգիական ոլորտի կարգավորող վերահսկողությանը և ստարտափների առջև ծառացած մարտահրավերներին։",
+    "ts": 1796060556343,
+    "overview": "Այսօրվա նորությունները կարևոր զարգացումներ են ընդգծում AI քաղաքականության, արտադրանքի թողարկումների և ոլորտի մրցակցության մեջ։ Anthropic-ը, Amazon-ը, Apple-ը, Google-ը և Nvidia-ն ռազմավարական քայլեր են կատարում AI-ի մշակման, կարգավորման և շուկայի ընդլայնման ուղղությամբ։",
     "items": [
       {
         "headline": "NVIDIA-ի ղեկավարը կվկայի Կոնգրեսում",
@@ -15156,13 +15156,64 @@
         "source": 16,
         "link": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
         "outlet": "The Decoder"
+      },
+      {
+        "headline": "Anthropic-ը հետաձգում է AI մոդելների թողարկումը",
+        "summary": "Anthropic-ը վեց շաբաթով հետաձգել է իր հաջորդ սերնդի AI մոդելների նախնական ուսուցումը և ավելի քան 100 աշխատակցի վերաուղղորդել անվտանգության թիմեր՝ միաժամանակ կոչ անելով AI-ի կարգավորման օրենքներ ընդունել։",
+        "source": 21,
+        "link": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Amazon-ը ներկայացնում է AI-ով աշխատող գրասենյակային գործիքներ",
+        "summary": "Amazon Web Services-ը (AWS) թողարկել է AI-ով աշխատող նոր արտադրողականության հավելվածներ՝ Quick Docs, Quick Sheets և Quick Slides, որոնք նախատեսված են մրցակցելու Microsoft-ի և Google-ի հետ։",
+        "source": 29,
+        "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+        "outlet": "TechCrunch"
+      },
+      {
+        "headline": "Apple-ը համաձայնագրեր է կնքում լրատվականների հետ Siri-ի համար",
+        "summary": "Apple-ը առևտրային համագործակցություն է սկսել մի քանի լրատվական հրատարակիչների հետ՝ ընդլայնելու Siri AI-ի կարողությունը՝ ճշգրիտ և արդի տեղեկատվություն տրամադրելու համար։",
+        "source": 20,
+        "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+        "outlet": "TechCrunch"
+      },
+      {
+        "headline": "Amazon-ը կվաճառի իր Trainium AI չիպերը",
+        "summary": "Amazon-ը նախատեսում է 2027 թվականի վերջից իր Trainium AI չիպերն ուղղակիորեն վաճառել երրորդ կողմի տվյալների կենտրոններին՝ մրցակցելով Nvidia-ի, AMD-ի և Google-ի հետ։",
+        "source": 27,
+        "link": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Google-ը հետ է կանգնում AI ուսուցման քաղաքականությունից",
+        "summary": "Google-ը հետ է կանգնել իր վիճահարույց AI ուսուցման քաղաքականությունից՝ սպառողների պաշտպանների քննադատությունից և իր AI ուսուցման պրակտիկաների վերաբերյալ իրավաբանական ընկերության հետաքննությունից հետո։",
+        "source": 6,
+        "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+        "outlet": "TechCrunch"
+      },
+      {
+        "headline": "Nvidia-ն խստացնում է չիպերի վերահսկողությունը",
+        "summary": "Nvidia-ն խստացնում է չիպերի վերահսկողությունը՝ նոր աշխատակիցներ ներգրավելով և հետևելու պահանջներ սահմանելով՝ մաքսանենգության և շեղումների դեմ պայքարելու համար։",
+        "source": 11,
+        "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+        "outlet": "TechCrunch"
       }
     ],
-    "releases": [],
+    "releases": [
+      {
+        "name": "Quick Docs, Quick Sheets, Quick Slides",
+        "note": "Amazon-ի AI-ով աշխատող գրասենյակային հավելվածներ"
+      },
+      {
+        "name": "Olmicro",
+        "note": "Բաց կոդով փոքր և արդյունավետ հիբրիդային AI մոդելներ"
+      }
+    ],
     "trending": [
       "thinkingmachines/Inkling-2-Mini",
       "SulphurAI/Sulphur-3",
-      "Lightricks/LTX-2.5"
+      "kandinskylab/Kandinsky-ImageSR-2.0"
     ]
   }
 ]
