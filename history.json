@@ -15215,5 +15215,69 @@
       "SulphurAI/Sulphur-3",
       "kandinskylab/Kandinsky-ImageSR-2.0"
     ]
+  },
+  {
+    "date": "2026-12-02",
+    "ts": 1796171994323,
+    "overview": "Օրվա նորությունները ընդգծում են AI մոդելների զարգացման զգալի առաջընթացները այնպիսի խոշոր տեխնոլոգիական ընկերությունների կողմից, ինչպիսիք են Mistral-ը և Amazon-ը, ինչպես նաև Google-ի ռազմավարական տեղաշարժը դեպի AI-ի խորը ինտեգրում իր Search արտադրանքի մեջ: Միաժամանակ, աճում է ուշադրությունը AI քաղաքականության, գաղտնիության և անվտանգության վրա, ինչի մասին են վկայում Google-ի նոր հնարավորությունը՝ հրաժարվելու AI ուսուցումից, և Մեծ Բրիտանիայի AI անվտանգության ինստիտուտի նախազգուշացումները:",
+    "items": [
+      {
+        "headline": "NVIDIA-ի ղեկավարը պաշտպանում է Չինաստանի ռազմավարությունը",
+        "summary": "NVIDIA-ի գործադիր տնօրեն Ջենսեն Հուանգը Կոնգրեսում պաշտպանել է Չինաստանին AI չիպեր վաճառելու ընկերության ռազմավարությունը՝ հերքելով արտահանման վերահսկողության խախտումները և անդրադառնալով ազգային անվտանգության մտահոգություններին։",
+        "source": 39,
+        "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+        "outlet": "TechCrunch"
+      },
+      {
+        "headline": "Google Search-ը կդառնա անձնական AI գործակալ",
+        "summary": "Ըստ ներքին ռազմավարական փաստաթղթի՝ Google-ը նախատեսում է 2027 թվականից իր Search-ը վերածել անձնական AI գործակալի, որը կկարողանա էլեկտրոնային նամակներ ուղարկել, գնումներ կատարել և զանգահարել բիզնեսներին։",
+        "source": 27,
+        "link": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Mistral-ը թողարկել է բաց մուլտիմոդալ մոդել",
+        "summary": "Mistral-ը թողարկել է իր առաջին բաց մուլտիմոդալ ներդրման մոդելը՝ Clipstral-ը, որը, ըստ հաղորդումների, մրցակցում է իր չափից վեց անգամ մեծ համակարգերի հետ։",
+        "source": 12,
+        "link": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Amazon-ը ներկայացրել է Ergo բաց AI մոդելը",
+        "summary": "Amazon-ը ներկայացրել է իր առաջին բաց քաշային AI մոդելը՝ Ergo-ն, որը դիրքավորվում է որպես ԱՄՆ-ի պատասխան Չինաստանի առաջատար բաց մոդելներին, սակայն սահմանափակումներ է դնում 20 միլիոն դոլարից ավելի եկամուտ ունեցող վերավաճառողների համար։",
+        "source": 18,
+        "link": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Google-ը թույլ է տալիս հրաժարվել AI ուսուցումից",
+        "summary": "Google-ը ներդնում է նոր կարգավորում, որը թույլ է տալիս օգտատերերին արգելափակել իր AI մոդելների ուսուցումը իրենց ակտիվության վրա՝ առանց որոնման պատմությունը կորցնելու։",
+        "source": 7,
+        "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+        "outlet": "The Verge"
+      },
+      {
+        "headline": "Մեծ Բրիտանիան զգուշացնում է AI զարգացման մասին",
+        "summary": "Մեծ Բրիտանիայի AI անվտանգության ինստիտուտը զգուշացնում է, որ AI-ի վրա հիմնված մոդելների զարգացումը գերազանցում է անվտանգության միջոցները։",
+        "source": 22,
+        "link": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
+        "outlet": "The Decoder"
+      }
+    ],
+    "releases": [
+      {
+        "name": "Mistral Multimodal Embed",
+        "note": "բաց մուլտիմոդալ ներդրման մոդել"
+      },
+      {
+        "name": "Ergo",
+        "note": "Amazon-ի առաջին բաց քաշային AI մոդել"
+      }
+    ],
+    "trending": [
+      "thinkingmachines/Inkling-2-Mini",
+      "baidu/Unlimited-SVG",
+      "Amazon-FMR/Ergo"
+    ]
   }
 ]
