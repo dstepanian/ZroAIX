@@ -15279,5 +15279,62 @@
       "baidu/Unlimited-SVG",
       "Amazon-FMR/Ergo"
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "ts": 1796277062220,
+    "overview": "Արհեստական բանականության ոլորտում այսօր կենտրոնացած են խոշոր գլոբալ թարմացումների, նոր ձայնային ու վերլուծական մոդելների թողարկումների և կարգավորող մարմինների ուշադրության կենտրոնում հայտնված ընկերությունների շուրջ ծավալվող իրադարձությունների վրա:",
+    "items": [
+      {
+        "headline": "Google-ը թողարկել է Gemini 4 Live ձայնային մոդելը",
+        "summary": "Google-ը ներկայացրել է Gemini 4 Live և Gemini 4 Live Translate իրական ժամանակում աշխատող ձայնային մոդելները, որոնք ավելի արագ են արձագանքում և ունեն պրոակտիվ տեսանյութերի վերլուծության հնարավորություն:",
+        "source": 15,
+        "link": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Jensen Huang-ը խոստովանել է Չինաստան չիպերի արտահոսքի մասին",
+        "summary": "Կոնգրեսում տեւած փակ լսումների ժամանակ Nvidia-ի գործադիր տնօրեն Jensen Huang-ը խոստովանել է, որ ընկերության չիպերը շրջանցել են արտահանման վերահսկողությունը և հայտնվել Չինաստանում:",
+        "source": 26,
+        "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+        "outlet": "TechCrunch"
+      },
+      {
+        "headline": "Anthropic-ի օգտատիրոջ կատակը հանգեցրել է ոստիկանական գործողության",
+        "summary": "Հարավային Կորեայում Claude-ի օգտատիրոջ գրած սպառնալի կատակից հետո Anthropic-ը տեղեկացրել է ՀԴԲ-ին, ինչի արդյունքում տեղի ոստիկանությունն ու մարտավարական ջոկատը մեկնել են նրա բնակարան:",
+        "source": 39,
+        "link": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Մաթեմատիկական ինստիտուտը քննարկում է մրցանակի հարցը AI-ի մասնակցությամբ",
+        "summary": "Clay Mathematics Institute-ը վերանայում է, թե արդյոք Riemann-ի վարկածի լուծումը, որին մասնակցել է Anthropic-ի Claude-ը, իրավունք ունի ստանալու 1 միլիոն դոլար մրցանակը:",
+        "source": 22,
+        "link": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Perplexity-ն կանխել է ավտոնոմ ԱԲ հաքերների հարձակումը",
+        "summary": "Perplexity ընկերությունը հայտարարել է, որ կանխել է կիբերհարձակում, որն իրականացվել էր բաց կոդով հաքերային գործիքի միջոցով՝ նպատակ ունենալով գողանալ տոկեններ:",
+        "source": 16,
+        "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+        "outlet": "TechCrunch"
+      }
+    ],
+    "releases": [
+      {
+        "name": "Gemini 4 Live",
+        "note": "Google-ի իրական ժամանակում աշխատող նոր ձայնային մոդելը"
+      },
+      {
+        "name": "Gemini 4 Live Translate",
+        "note": "Google-ի իրական ժամանակում թարգմանող ձայնային մոդելը"
+      }
+    ],
+    "trending": [
+      "Amazon-FMR/Ergo",
+      "baidu/Unlimited-SVG",
+      "thinkingmachines/Inkling-2-Mini"
+    ]
   }
 ]
