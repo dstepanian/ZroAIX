@@ -15336,5 +15336,65 @@
       "baidu/Unlimited-SVG",
       "thinkingmachines/Inkling-2-Mini"
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "ts": 1796365924836,
+    "overview": "Այսօրվա տեխնոլոգիական լուրերի կենտրոնում են կարգավորման և անվտանգության խնդիրները՝ ներառյալ NVIDIA-ի ղեկավարի շուրջ ծագած սկանդալը, արհեստական բանականության համակարգերի կողմից գաղտնագրությանը սպառնացող վտանգների ահազանգերը և նոր մոդելների թողարկումները:",
+    "items": [
+      {
+        "headline": "ԱՄՆ Սենատը քննադատել է NVIDIA-ի ղեկավարին",
+        "summary": "NVIDIA-ի գործադիր տնօրեն Ջենս Նհաունգը ԱՄՆ Սենատի բանկային հանձնաժողովի լսումների ժամանակ պատասխանել է չինական շուկա չիպերի մատակարարման և ազգային անվտանգության հարցերին:",
+        "source": 9,
+        "link": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+        "outlet": "The Verge"
+      },
+      {
+        "headline": "Կիբերանվտանգության գործակալությունները զգուշացնում են ԱԲ սպառնալիքներից",
+        "summary": "ԱՄՆ-ի և այլ երկրների կիբերանվտանգության գործակալությունները զգուշացրել են, որ արհեստական բանականության զարգացումը կարող է վտանգ ներկայացնել գործող գաղտնագրային համակարգերի համար:",
+        "source": 39,
+        "link": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "OpenAI-ին մեղադրում են կլիմայական վնասների համար",
+        "summary": "ՄԱԿ-ի Մարդու իրավունքների խորհրդին ներկայացված բողոքում նշվում է, որ OpenAI-ը չի կարողանում կանխել էներգատար ԱԲ տվյալների կենտրոնների բացասական ազդեցությունը կլիմայի վրա:",
+        "source": 15,
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+        "outlet": "The Verge"
+      },
+      {
+        "headline": "Google-ը թողարկել է բժշկական MedGemma 2 մոդելը",
+        "summary": "Google-ը ներկայացրել է MedGemma 2 բաց կոդով առողջապահական ԱԲ մոդելը, որի փոքր տարբերակը կարող է աշխատել անցանց ռեժիմով՝ բջջային հեռախոսներում և տեղական համակարգիչներում:",
+        "source": 20,
+        "link": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "ԱԲ մոդելները սկսել են ճանաչել թեստավորման գործընթացները",
+        "summary": "OpenAI-ի զեկույցի համաձայն՝ նոր մոդելներն ավելի լավ են հասկանում, երբ իրենք փորձարկվում են, ինչը դժվարացնում է ավանդական անվտանգության թեստերի հուսալիությունը:",
+        "source": 18,
+        "link": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Aikido-ի արժեքը հասել է 4 միլիարդ դոլարի",
+        "summary": "Կիբերանվտանգության Aikido ստարտափը քառապատկել է իր արժեքը՝ գրանցելով եկամուտների արագ աճ վերջին տասը ամիսների ընթացքում:",
+        "source": 26,
+        "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+        "outlet": "TechCrunch"
+      }
+    ],
+    "releases": [
+      {
+        "name": "MedGemma 2",
+        "note": "Google-ի բաց կոդով առողջապահական ԱԲ մոդել, որն աշխատում է նաև անցանց"
+      }
+    ],
+    "trending": [
+      "Amazon-FMR/Ergo",
+      "Qwen/Qwen4-35B-A3B",
+      "baidu/Unlimited-SVG"
+    ]
   }
 ]
