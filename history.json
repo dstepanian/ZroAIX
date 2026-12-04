@@ -15396,5 +15396,62 @@
       "Qwen/Qwen4-35B-A3B",
       "baidu/Unlimited-SVG"
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "ts": 1796424699196,
+    "overview": "Տեխնոլոգիական ոլորտում ուշադրության կենտրոնում են արհեստական բանականության անվտանգության, կիբերսպառնալիքների և կարգավորող մարմինների ուշադրությանն արժանացած խոշոր ընկերությունների գործողությունները, ինչպես նաև չիպերի արտադրության ընդլայնմանն ուղղված միլիարդավոր ներդրումները:",
+    "items": [
+      {
+        "headline": "TSMC-ն 100 միլիարդ դոլար է ներդնում",
+        "summary": "TSMC-ն պատրաստվում է ևս 100 միլիարդ դոլար ներդնել ԱՄՆ-ի Արիզոնա նահանգում գտնվող իր կիսահաղորդչային գործարանի ընդլայնման համար՝ պայմանավորված չիպերի մեծ պահանջարկով:",
+        "source": 1,
+        "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+        "outlet": "TechCrunch"
+      },
+      {
+        "headline": "Բիլ Գեյթսի զգուշացումը կիբերսպառնալիքների մասին",
+        "summary": "Բիլ Գեյթսը զգուշացրել է բանկերին և հիվանդանոցներին սպառնացող արհեստական բանականության միջոցով իրականացվող աննախադեպ կիբերհարձակումների մասին, քանի դեռ արհեստական բանականությամբ գրված կոդերը չեն ապահովել անվտանգությունը:",
+        "source": 19,
+        "link": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "DoorDash-ը տուժել է կիբերհարձակումից",
+        "summary": "DoorDash ընկերությունը հայտնել է տվյալների արտահոսքի մասին, որը տեղի է ունեցել նոյեմբերին հարձակվողների կողմից ավտոմատացված արհեստական բանականության գործիքների կիրառման հետևանքով:",
+        "source": 23,
+        "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+        "outlet": "The Verge"
+      },
+      {
+        "headline": "Meta-ն խստացնում է կանոնները Instagram-ում",
+        "summary": "Meta-ն արգելելու է առանց մակնշման արհեստական բանականության միջոցով ստեղծված բովանդակության հայտնվելը Instagram-ի առաջարկվող հոսքերում՝ պայքարելով կեղծ ազդեցիկների տարածման դեմ:",
+        "source": 27,
+        "link": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Նվազեցվում են պոստկվանտային կրիպտոգրաֆիայի անցման ժամկետները",
+        "summary": "Google-ը հայտարարել է, որ 2027 թվականի մարտից Chrome-ը կդադարի վստահել հնացած հիմնական վկայագրերին՝ արագացնելու անցումը պոստկվանտային կրիպտոգրաֆիային:",
+        "source": 26,
+        "link": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
+        "outlet": "The Decoder"
+      }
+    ],
+    "releases": [
+      {
+        "name": "FLUX 3.1 Image",
+        "note": "Պատկերների գեներացման և խմբագրման նոր մոդել Black Forest Labs-ից"
+      },
+      {
+        "name": "Qwen4-35B-A3B",
+        "note": "Alibaba-ի նոր բաց լեզվական մոդել՝ պատկերների մշակման հնարավորությամբ"
+      }
+    ],
+    "trending": [
+      "Qwen/Qwen4-35B-A3B",
+      "Amazon-FMR/Ergo",
+      "baidu/Unlimited-SVG"
+    ]
   }
 ]
