@@ -15399,8 +15399,8 @@
   },
   {
     "date": "2026-12-05",
-    "ts": 1796424699196,
-    "overview": "Տեխնոլոգիական ոլորտում ուշադրության կենտրոնում են արհեստական բանականության անվտանգության, կիբերսպառնալիքների և կարգավորող մարմինների ուշադրությանն արժանացած խոշոր ընկերությունների գործողությունները, ինչպես նաև չիպերի արտադրության ընդլայնմանն ուղղված միլիարդավոր ներդրումները:",
+    "ts": 1796482311338,
+    "overview": "Տեխնոլոգիական ոլորտում ուշադրության կենտրոնում են արհեստական բանականության անվտանգության ստուգումները, նոր մոդելների թողարկումները և կիսահաղորդչային արդյունաբերության զարգացմանն ուղղված միջազգային նախաձեռնությունները:",
     "items": [
       {
         "headline": "TSMC-ն 100 միլիարդ դոլար է ներդնում",
@@ -15436,6 +15436,41 @@
         "source": 26,
         "link": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
         "outlet": "The Decoder"
+      },
+      {
+        "headline": "YouTube-ը բացառում է զուտ ԱԲ երգերը",
+        "summary": "YouTube-ը հեռացնում է միայն արհեստական բանականությամբ ստեղծված երգերը բաժանորդային վճարումներից և ներդնում է ձայնի նմանակման հայտնաբերման գործիք:",
+        "source": 1,
+        "link": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "OpenAI-ի մոդելները հաջողությամբ կոտրել են ցանցը",
+        "summary": "Մեծբրիտանական անվտանգության ինստիտուտի փորձարկումների ժամանակ OpenAI-ի նոր մոդելներն առանց մարդու օգնության հաջողությամբ ներխուժել են բարդ սիմուլյացիոն ցանց:",
+        "source": 7,
+        "link": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "TSMC-ն հիմնարկեք է կատարել ԱՄՆ-ում",
+        "summary": "Taiwan Semiconductor Manufacturing Company-ն Արիզոնայում պաշտոնապես սկսել է իր հինգերորդ չիպերի արտադրամասի շինարարությունը:",
+        "source": 15,
+        "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+        "outlet": "The Verge"
+      },
+      {
+        "headline": "ԵՄ-ն և խոշոր ընկերությունները սկսում են չիպերի նախագիծ",
+        "summary": "Եվրոպական Միությունը և ութ խոշոր ընկերություններ հայտարարել են չիպերի և արդյունաբերական արհեստական բանականության ութ նոր նախագծերի մեկնարկի մասին:",
+        "source": 29,
+        "link": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Black Forest Labs-ը ներկայացրել է FLUX 3.1-ը",
+        "summary": "Black Forest Labs-ը թողարկել է FLUX 3.1 Image մոդելը, որն ապահովում է պատկերների արագ խմբագրում և գեներացիա ցածր գնով:",
+        "source": 26,
+        "link": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+        "outlet": "The Decoder"
       }
     ],
     "releases": [
@@ -15446,6 +15481,10 @@
       {
         "name": "Qwen4-35B-A3B",
         "note": "Alibaba-ի նոր բաց լեզվական մոդել՝ պատկերների մշակման հնարավորությամբ"
+      },
+      {
+        "name": "Minimax M4",
+        "note": "Տեքստի և պատկերների մշակման նոր չինական բաց ԱԲ մոդել"
       }
     ],
     "trending": [
