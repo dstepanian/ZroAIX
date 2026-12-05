@@ -15492,5 +15492,46 @@
       "Amazon-FMR/Ergo",
       "baidu/Unlimited-SVG"
     ]
+  },
+  {
+    "date": "2026-12-06",
+    "ts": 1796509865938,
+    "overview": "Արհեստական բանականության ոլորտում առաջատար լաբորատորիաները համատեղ հայտարարություններ են տարածում ինտերնետային անվտանգության խոցելիությունների մասին, մինչդեռ կարգավորող մարմինները և ընկերությունները բախվում են տվյալների գաղտնիության ու անվտանգության նոր մարտահրավերների հետ:",
+    "items": [
+      {
+        "headline": "OpenAI-ի և Anthropic-ի հայտարարությունը կրիպտոգրաֆիայի մասին",
+        "summary": "OpenAI-ն և Anthropic-ը հանդես են եկել համատեղ հայտարարությամբ՝ նշելով, որ իրենց չթողարկված մոդելները հայտնաբերել են ինտերնետային գաղտնագրման համակարգերի թույլ կողմերը, ինչի պատճառով ծրագրում են մինչև 2027 թվականի կեսերը անցնել NIST-ի ստանդարտներին:",
+        "source": 4,
+        "link": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "DoorDash-ի տվյալների արտահոսքը՝ ԱԲ գործիքների պատճառով",
+        "summary": "DoorDash-ը հաստատել է, որ հաքերները, օգտագործելով արհեստական բանականության գործիքներ, կարողացել են մուտք գործել օգտատերերի տվյալներ մի քանի երկրներում,նշելով սակայն, որ վճարային տվյալները չեն վնասվել:",
+        "source": 13,
+        "link": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Anthropic-ը հրաժարվել է տրամադրել անվտանգության ամբողջական զեկույցը",
+        "summary": "Anthropic-ը հրաժարվել է Մեծ Բրիտանիայի խորհրդարանին տրամադրել METR անվտանգության զեկույցի չխմբագրված տարբերակը՝ պատճառաբանելով առևտրային գաղտնիքի պահպանությունը և մրցակիցներին առավելություն չտալու անհրաժեշտությունը:",
+        "source": 20,
+        "link": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Minimax-ը թողարկել է նոր M4 մոդելը",
+        "summary": "Չինական Minimax ընկերությունը ներկայացրել է M4 տեքստային և վիզուալ ԱԲ մոդելը, որը համեմատելի արդյունքներ է ցույց տալիս առաջատար մրցակիցների հետ՝ կեսից պակաս ծախսերի պայմաններում:",
+        "source": 16,
+        "link": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
+        "outlet": "The Decoder"
+      }
+    ],
+    "releases": [],
+    "trending": [
+      "Qwen/Qwen4-35B-A3B",
+      "Amazon-FMR/Ergo",
+      "baidu/Unlimited-SVG"
+    ]
   }
 ]
