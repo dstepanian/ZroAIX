@@ -15495,8 +15495,8 @@
   },
   {
     "date": "2026-12-06",
-    "ts": 1796509865938,
-    "overview": "Արհեստական բանականության ոլորտում առաջատար լաբորատորիաները համատեղ հայտարարություններ են տարածում ինտերնետային անվտանգության խոցելիությունների մասին, մինչդեռ կարգավորող մարմինները և ընկերությունները բախվում են տվյալների գաղտնիության ու անվտանգության նոր մարտահրավերների հետ:",
+    "ts": 1796568640955,
+    "overview": "Այսօրվա տեխնոլոգիական լուրերը կենտրոնացած են արհեստական բանականության մոդելների նոր հնարավորությունների, անվտանգության և մաթեմատիկական հետազոտությունների վրա:",
     "items": [
       {
         "headline": "OpenAI-ի և Anthropic-ի հայտարարությունը կրիպտոգրաֆիայի մասին",
@@ -15524,6 +15524,41 @@
         "summary": "Չինական Minimax ընկերությունը ներկայացրել է M4 տեքստային և վիզուալ ԱԲ մոդելը, որը համեմատելի արդյունքներ է ցույց տալիս առաջատար մրցակիցների հետ՝ կեսից պակաս ծախսերի պայմաններում:",
         "source": 16,
         "link": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "OpenAI-ի և Anthropic-ի հայտարարությունը կրիպտոգրաֆիայի մասին",
+        "summary": "OpenAI-ն և Anthropic-ը հանդես են եկել համատեղ հայտարարությամբ՝ անդրադառնալով ինտերնետային անվտանգության հիմքում ընկած կրիպտոգրաֆիայում հայտնաբերված թույլ կողմերին, որոնք, սակայն, անմիջական սպառնալիք չեն ներկայացնում:",
+        "source": 16,
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+        "outlet": "The Verge"
+      },
+      {
+        "headline": "ԱԲ մոդելները կարող են կիսել համընդհանուր գիտելիքների տարածություն",
+        "summary": "Սթենֆորդի հետազոտողները պարզել են, որ լեզվական մոդելները կարող են փոխանակել ներքին ազդանշաններ՝ հաստատելով այն վարկածը, թե դրանք կիսում են գիտելիքների համընդհանուր տարածություն:",
+        "source": 6,
+        "link": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "ԱԲ մոդելի հնարավոր մաթեմատիկական ապացույցը",
+        "summary": "Հաղորդվում է, որ OpenAI-ի արհեստական բանականության մոդելը հնարավոր է լուծել կամ հերքել է մաթեմատիկական հայտնի խնդիրներից մեկը, եթե արդյունքները հաստատվեն գիտական հանրության կողմից:",
+        "source": 7,
+        "link": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "YouTube-ը սահմանափակումներ է մտցնում ԱԲ երաժշտության համար",
+        "summary": "YouTube-ը դադարեցրել է բացառապես արհեստական բանականությամբ ստեղծված երաժշտական ստեղծագործությունների վճարումները բաժանորդային ֆոնդից:",
+        "source": 17,
+        "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+        "outlet": "TechCrunch"
+      },
+      {
+        "headline": "Էժան մինի-ինտերնետային միջավայր ԱԲ մոդելների մարզման համար",
+        "summary": "Հետազոտողները ստեղծել են 20 դոլարից պակաս արժողությամբ որոնման միջավայր՝ ԱԲ հետազոտական գործակալներին մարզելու համար, որոնք արդյունավետությամբ գերազանցել են ավելի մեծ համակարգերի:",
+        "source": 8,
+        "link": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
         "outlet": "The Decoder"
       }
     ],
