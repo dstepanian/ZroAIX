@@ -15568,5 +15568,53 @@
       "Amazon-FMR/Ergo",
       "baidu/Unlimited-SVG"
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "ts": 1796596254024,
+    "overview": "Այսօրվա տեխնոլոգիական և արհեստական բանականության լուրերում կենտրոնացած են արհեստական բանականության կիրառման սահմանափակումների, հեղինակային իրավունքների պաշտպանության և նոր մոเดլների գիտական ու կիրառական նշանակության շուրջ զարգացումները:",
+    "items": [
+      {
+        "headline": "YouTube-ը զրկում է եկամտաբերությունից ԱԲ երաժշտությունը",
+        "summary": "YouTube-ը հայտարարել է արհեստական բանականության միջոցով ստեղծված երաժշտության դեմոնետիզացման մասին և ներկայացնում է ձולերի ու ձայների նմանակումը հայտնաբերող նոր գործիք:",
+        "source": 9,
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+        "outlet": "The Verge"
+      },
+      {
+        "headline": "Riemann-ի վարկածի ապացույցը դեռևս մրցանակ չի ստացել",
+        "summary": "Clay Mathematics Institute-ը բարձր է գնահատել Anthropic-ի հետազոտողի կողմից ներկայացված Riemann-ի վարկածի ապացույցը, սակայն միլիոն դոլար մրցանակը չի վճարի, քանի դեռ մարդիկ լիովին չեն ստուգել և հասկացել այն:",
+        "source": 12,
+        "link": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "ԱԲ դետեկտորների գործածության սահմանափակումներ",
+        "summary": "Pangram ընկերության գործադիր տնօրեն Մաքս Սպերոն խոստովանել է, որ ընկերության ԱԲ դետեկտորը անսխալական չէ, հատկապես մարդու և ԱԲ-ի համատեղ ստեղծագործության դեպքում:",
+        "source": 14,
+        "link": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Claude-ը որպես քաղաքական ուղեցույց",
+        "summary": "Ըստ The Decoder-ի տվյալների՝ ԱՄՆ-ում նախընտրական շրջանում այն ​​տարածքներում, որտեղ լրատվական լուսաբանումը քիչ է եղել, օգտատերերն ավելի հաճախ են դիմել Claude-ին ընտրական հարցերում կողմնորոշվելու համար:",
+        "source": 10,
+        "link": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Apple-ը կարող է ստեղծել App Store ԱԲ գործակալների համար",
+        "summary": "Bloomberg-ի հաղորդմամբ՝ Apple-ը դիտարկում է Siri-ի և երրորդ կողմի ԱԲ գործակալների ինտեգրման հնարավորությունը՝ ստեղծելով հատուկ հավելվածների շուկա:",
+        "source": 5,
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+        "outlet": "The Verge"
+      }
+    ],
+    "releases": [],
+    "trending": [
+      "Qwen/Qwen4-35B-A3B",
+      "Amazon-FMR/Ergo",
+      "baidu/Unlimited-SVG"
+    ]
   }
 ]
