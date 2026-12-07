@@ -15571,8 +15571,8 @@
   },
   {
     "date": "2026-12-07",
-    "ts": 1796596254024,
-    "overview": "Այսօրվա տեխնոլոգիական և արհեստական բանականության լուրերում կենտրոնացած են արհեստական բանականության կիրառման սահմանափակումների, հեղինակային իրավունքների պաշտպանության և նոր մոเดլների գիտական ու կիրառական նշանակության շուրջ զարգացումները:",
+    "ts": 1796665742771,
+    "overview": "Այսօրվա տեխնոլոգիական նորությունների հիմնական թեմաները ներառում են AI-ի զարգացման հետ կապված անվտանգության մտահոգությունները, նոր մոդելների և գործիքների թողարկումները, ինչպես նաև խոշոր ընկերությունների միաձուլման և ձեռքբերման փորձերը։",
     "items": [
       {
         "headline": "YouTube-ը զրկում է եկամտաբերությունից ԱԲ երաժշտությունը",
@@ -15608,9 +15608,56 @@
         "source": 5,
         "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
         "outlet": "The Verge"
+      },
+      {
+        "headline": "OpenAI-ի գիտական ​​տնօրենը կոչ է անում դադարեցնել AI-ի մրցավազքը",
+        "summary": "OpenAI-ի գլխավոր գիտնական Յակուբ Պաչոցկին մտահոգություն է հայտնել AI-ի չվերահսկվող զարգացման և «զենքի մրցավազքի» վտանգի վերաբերյալ՝ կոչ անելով սահմանել զարգացման դադարեցման կետեր։",
+        "source": 22,
+        "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+        "outlet": "MIT Tech Review"
+      },
+      {
+        "headline": "ԱՄՆ հետախուզությունը սահմանափակումներ է պահանջում AI-ի հետազոտության մեջ",
+        "summary": "ԱՄՆ Ազգային անվտանգության գործակալությունը (NSA) քննարկում է AI-ով աջակցվող կրիպտոգրաֆիայի հետազոտության սահմանափակումները՝ կապված այն բանից, որ Anthropic, OpenAI և Google-ը արագ առաջընթաց են գրանցել կրիպտոգրաֆիան կոտրելու մեթոդների մշակման գործում։",
+        "source": 23,
+        "link": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Anthropic-ի CEO-ն հայտարարում է ներդրողի «մաֆիոզ» սպառնալիքների մասին",
+        "summary": "Anthropic-ի գործադիր տնօրեն Դարիո Ամոդեին հայտարարել է, որ ներդրողը «մաֆիոզի» նման սպառնալիքներ է օգտագործել՝ ընկերությանը պարտադրելու դեմ դուրս գալ Կալիֆոռնիայի SB 1047 օրինագծի դեմ, որը կարգավորում է AI-ի անվտանգությունը։",
+        "source": 2,
+        "link": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Emaar-ի հիմնադիրը կոչ է անում պատասխանատվության AI մատակարարներին",
+        "summary": "Emaar-ի հիմնադիր Մոհամեդ Ալի Ալաբարը, ով օգտագործում է AI գործակալներ իր բիզնեսում, սպառնում է հայց ներկայացնել խոշոր AI մատակարարների դեմ, եթե նրանք չկարողանան ապահովել իրենց մոդելների անվտանգությունը՝ նկատի ունենալով AI-ի կողմից իրականացվող կիբերհարձակումների աճը։",
+        "source": 7,
+        "link": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Cohere-ը թարմացնում է իր բաց կոդով տրված տրանսկրիպցիայի մոդելը",
+        "summary": "Cohere-ը թարմացրել է իր բաց կոդով տրված տրանսկրիպցիայի մոդելը, որն ունի խոսքը մաքրելու ռեժիմ, որը հարմար է dictation-ի համար, և թողարկել է nano տարբերակ։",
+        "source": 11,
+        "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+        "outlet": "TechCrunch"
+      },
+      {
+        "headline": "Tidal-ը հեռացնում է 29 միլիոն AI երգեր",
+        "summary": "Tidal երաժշտական ​​ծառայությունը հեռացնում է մոտ 29 միլիոն AI-ով ստեղծված երգեր, որոնցից 96%-ը երբևէ մեկ լսում չի ստացել։",
+        "source": 9,
+        "link": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+        "outlet": "Ars Technica"
       }
     ],
-    "releases": [],
+    "releases": [
+      {
+        "name": "Cohere Transcription model",
+        "note": "Թարմացված բաց կոդով տրված տրանսկրիպցիայի մոդել nano տարբերակով"
+      }
+    ],
     "trending": [
       "Qwen/Qwen4-35B-A3B",
       "Amazon-FMR/Ergo",
