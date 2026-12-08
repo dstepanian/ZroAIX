@@ -15663,5 +15663,69 @@
       "Amazon-FMR/Ergo",
       "baidu/Unlimited-SVG"
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "ts": 1796750662888,
+    "overview": "Այսօրվա տեխնոլոգիական նորությունների հիմնական թեմաները ներառում են արհեստական ​​ինտելեկտի նոր պատկերային մոդելների թողարկումը, AI-ի կողմից ստեղծված բովանդակության վերաբերյալ իրավական հայցերը և AI-ի կողմից կառավարվող նոր գործիքների ու ծառայությունների ներդրումը տարբեր ոլորտներում:",
+    "items": [
+      {
+        "headline": "Google-ը ներկայացրել է Nano Banana 3 պատկերային AI մոդելը",
+        "summary": "Google-ը թողարկել է իր նոր Nano Banana 3 պատկերային AI մոդելը, որը աջակցում է թափանցիկությանը և շերտերին, ինչպես նաև թույլ է տալիս օգտատերերին ստեղծել իրենց սեփական ոճերը Gemini-ի միջոցով:",
+        "source": 1,
+        "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+        "outlet": "Ars Technica"
+      },
+      {
+        "headline": "The New York Times-ը հայց է ներկայացրել SpaceXAI-ի դեմ",
+        "summary": "The New York Times-ը հայց է ներկայացրել SpaceXAI-ի դեմ՝ պնդելով, որ Grok չաթբոտը մարզվել է իրենց հեղինակային իրավունքով պաշտպանված նյութերի վրա, ինչը նմանատիպ հայցերին է միանում OpenAI-ի և Microsoft-ի դեմ:",
+        "source": 13,
+        "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+        "outlet": "TechCrunch"
+      },
+      {
+        "headline": "Niantic-ը ներկայացրել է Vega AI մոդելը՝ իրական աշխարհը 3D քարտեզագրելու համար",
+        "summary": "Pokémon Go-ի ստեղծող Niantic-ը ներկայացրել է Vega AI մոդելը, որը կարող է արագորեն վերածել լուսանկարներն ու սենսորային տվյալները իրական աշխարհի ճշգրիտ 3D քարտեզի:",
+        "source": 5,
+        "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+        "outlet": "MIT Tech Review"
+      },
+      {
+        "headline": "Roblox-ը ԱՄՆ-ում թողարկել է իր AI խաղերի ստեղծման գործիքը",
+        "summary": "Roblox-ը ԱՄՆ-ում թողարկել է իր Build AI գործիքը, որը թույլ է տալիս օգտատերերին ստեղծել խաղեր բջջային հեռախոսներով՝ օգտագործելով AI հրահանգները:",
+        "source": 18,
+        "link": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
+        "outlet": "The Verge"
+      },
+      {
+        "headline": "Anthropic-ը խորհուրդ է տալիս ստուգել պարզ կոդի անհրաժեշտությունը AI գործակալներ կառուցելուց առաջ",
+        "summary": "Anthropic-ը հրապարակել է ուղեցույց՝ խորհուրդ տալով ընկերություններին նախ ստուգել, թե արդյոք պարզ կոդը կարող է կատարել աշխատանքը, նախքան AI գործակալներ արտադրության մեջ ներդնելը:",
+        "source": 21,
+        "link": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "AI-ն արագացնում է ծերացումը դադարեցնող դեղերի որոնումը",
+        "summary": "AI-ի կիրառումը արագացնում է ծերացումը դադարեցնող միացությունների որոնումը, թեև վերջնական ապացույցները դեռևս պակասում են, ինչպես նշում է Հարվարդի գենետիկ Դեյվիդ Սինքլերը:",
+        "source": 24,
+        "link": "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/",
+        "outlet": "The Decoder"
+      }
+    ],
+    "releases": [
+      {
+        "name": "Nano Banana 3",
+        "note": "Նոր AI պատկերային մոդել"
+      },
+      {
+        "name": "Vega",
+        "note": "Իրական աշխարհը 3D քարտեզագրող AI մոդել"
+      }
+    ],
+    "trending": [
+      "Qwen/Qwen4-35B-A3B",
+      "Amazon-FMR/Ergo",
+      "baidu/Unlimited-SVG"
+    ]
   }
 ]
