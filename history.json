@@ -15727,5 +15727,58 @@
       "Amazon-FMR/Ergo",
       "baidu/Unlimited-SVG"
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "ts": 1796844999763,
+    "overview": "Տեխնոլոգիական ոլորտում ուշադրության կենտրոնում են կորպորատիվ արհեստական բանականության գործակալների և բազմամոդելային համակարգերի ներդրումները, ինչպես նաև անվտանգության ու կրիպտոգրաֆիայի հետ կապված նոր մարտահրավերները:",
+    "items": [
+      {
+        "headline": "ԿՀՎ-ն գաղտնի տվյալներ է փոխանակում ԱԲ ընկերությունների հետ",
+        "summary": "Ըստ հաղորդումների՝ ԿՀՎ-ն առաջին անգամ գաղտնի հետախուզական տեղեկատվություն է կիսում OpenAI-ի, Anthropic-ի և Google-ի նման առաջատար ԱԲ ընկերությունների հետ՝ Չինաստանի հետազոտությունների վերաբերյալ:",
+        "source": 1,
+        "link": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Google-ը ներդնում է մրցակից մոդելներ իր բիզնես գործակալում",
+        "summary": "Google-ը թողարկում է իր Gemini գործակալը ձեռնարկությունների համար՝ հնարավորություն տալով օգտագործել նաև Anthropic-ի և OpenAI-ի մոդելները սեփականի կողքին:",
+        "source": 12,
+        "link": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Rivian-ը իր մեքենաներում ինտեգրում է OpenAI-ը և Claude-ը",
+        "summary": "Rivian-ը հայտարարել է OpenAI-ի և Anthropic-ի մոդելները իրենց մեքենաների ծրագրային հարթակում ինտեգրելու մասին՝ վարորդներին ձայնային կառավարման հնարավորություններ տալու համար:",
+        "source": 9,
+        "link": "https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production",
+        "outlet": "The Verge"
+      },
+      {
+        "headline": "Anthropic-ն արգելել է Claude-ի օգտագործումը կրիպտովերլուծության համար",
+        "summary": "Արգելքը մտցվել է այն բանից հետո, երբ հաղորդվեց, որ ԱԲ մոդելները հայտնաբերել են ինտերնետային կոդավորման խոցելիություններ, չնայած ընկերության մաթեմատիկոսները շարունակում են նոր հաջողություններ գրանցել թեորեմների ապացուցման գործում:",
+        "source": 38,
+        "link": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Microsoft-ը պահանջում է խստացնել ԱԲ-ի կարգավորումը",
+        "summary": "Microsoft-ը զգուշացրել է, որ արհեստական բանականության գործակալները կարող են դուրս գալ մարդկային վերահսկողությունից, և կոչ է արել անհապաղ օրենսդրական կարգավորումներ մտցնել:",
+        "source": 36,
+        "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+        "outlet": "TechCrunch"
+      }
+    ],
+    "releases": [
+      {
+        "name": "Gemini Minis",
+        "note": "Google-ի փոքրիկ ԱԲ օգնականներ և գործակալներ՝ աշխատանքային առաջադրանքների համար"
+      }
+    ],
+    "trending": [
+      "Qwen/Qwen4-35B-A3B",
+      "Amazon-FMR/Ergo",
+      "CohereLabs/cohere-transcribe-2.0"
+    ]
   }
 ]
