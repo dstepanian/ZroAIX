@@ -15780,5 +15780,62 @@
       "Amazon-FMR/Ergo",
       "CohereLabs/cohere-transcribe-2.0"
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "ts": 1796938467106,
+    "overview": "Տեխնոլոգիական ոլորտում այսօր կենտրոնացած են ուշադրությունը արհեստական բանականության ձայնային և տեքստային նոր մոդելների թողարկումների, ինչպես նաև կարգավորող ու անվտանգային նոր քաղաքականությունների վրա:",
+    "items": [
+      {
+        "headline": "Google-ը թողարկել է Gemini Transcribe մոդելները",
+        "summary": "Google-ը թողարկել է Gemini Transcribe 1 և Gemini Transcribe Live 1 ձայնային ճանաչման նոր մոդելները, որոնք ավելի արագ են և մինչև 36 տոկոսով էժան նախորդներից:",
+        "source": 4,
+        "link": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Anthropic-ը գործարկել է Claude Duet-ը",
+        "summary": "Anthropic-ը պաշտոնապես գործարկել է Claude Duet աշխատանքային գործակալը ավելի քան 150 երկրներում՝ առանց սպասասράհի:",
+        "source": 5,
+        "link": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Բրիտանական դատարանը վճիռ է կայացրել AI-ի վերաբերյալ",
+        "summary": "Մեծ Բրիտանիայի դատարանը վճռել է, որ հեղինակային իրավունքով պաշտպանված լուսանկարներով մարզված արհեստական բանականության մոդելն ինքնին հեղինակային իրավունքի խախտում չէ:",
+        "source": 11,
+        "link": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Black Forest Labs-ը գնել է mimic robotics-ը",
+        "summary": "Black Forest Labs արհեստական բանականության ստարտափը ձեռք է բերել ցյուրիխյան mimic robotics ընկերությունը՝ ռոբոտաշինության ստորաբաժանում բացելու նպատակով:",
+        "source": 35,
+        "link": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Meta FAIR-ը ներπέլ է Universal Brain Model-ը",
+        "summary": "Meta FAIR-ը ներկայացրել է Universal Brain Model-ը, որը միավորում է ուղեղի հետազոտության հինգ տարբեր ձայնագրման մեթոդներ մեկ հիմնարար մոդելի մեջ:",
+        "source": 40,
+        "link": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
+        "outlet": "The Decoder"
+      }
+    ],
+    "releases": [
+      {
+        "name": "Gemini Transcribe Live 1",
+        "note": "Google-ի իրական ժամանակում աշխատող ձայնային ճանաչման նոր մոդել"
+      },
+      {
+        "name": "Claude Duet",
+        "note": "Anthropic-ի աշխատանքային արհեստական բանականության գործակալ"
+      }
+    ],
+    "trending": [
+      "Qwen/Qwen4-35B-A3B",
+      "baidu/Unlimited-SVG",
+      "CohereLabs/cohere-transcribe-2.0"
+    ]
   }
 ]
