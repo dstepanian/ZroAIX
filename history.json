@@ -15837,5 +15837,62 @@
       "baidu/Unlimited-SVG",
       "CohereLabs/cohere-transcribe-2.0"
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "ts": 1797028623243,
+    "overview": "Տեխնոլոգիական ոլորտում ուշադրության կենտրոնում են արհեստական բանականության առաջատար մոդելների նոր գործարկումները, անվտանգության և ռեսուրսների սպառման հետ կապված նոր հետազոտությունները, ինչպես նաև խոշոր տեխնոլոգիական ընկերությունների շուրջ ծավալվող զարգացումները:",
+    "items": [
+      {
+        "headline": "OpenAI-ը ներկայացրել է GPT-6.3 Astra մոդելը",
+        "summary": "OpenAI-ը թողարկել է GPT-6.3 Astra ֆլագմանային մոդելը, որն ունակ է ուղղակիորեն մշակելու աուդիո և վիդեո տվյալներ՝ առանց տեքստային հնչյունագրությունների կամ նախնական այլ գործիքների կարիքի:",
+        "source": 4,
+        "link": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Anthropic-ը զգուշացնում է արագ զարգացող ԱԲ-ի մասին",
+        "summary": "Anthropic-ի նոր հետազոտության համաձայն՝ առանց նպատակային սահմանափակումների արհեստական բանականության մոդելները կարող են գերազանցել մարդկային փորձագետներին արդեն մինչև 2028 թվականի վերջը:",
+        "source": 9,
+        "link": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Midjourney-ն թողարկել է V9 թարմացումը",
+        "summary": "Midjourney-ն անցել է V9 տարբերակին, որն ապահովում է ավելի երկար հրահանգների մշակում, գծագրերի ու տպագրության գեներացում, ինչպես նաև ներառում է նոր վեբ ինտերֆեյս և 4K բարելավման գործիք:",
+        "source": 8,
+        "link": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "OpenAI-ը հրապարակել է ԱԲ ծանրաբեռնվածության տվյալներ",
+        "summary": "OpenAI-ի առաջին մանրամասն վիճակագրությունը ցույց է տալիս, որ ChatGPT-ի և Codex-ի հարցումների մեծ մասն սպառում է համեմատաբար քիչ էներգիա, մինչդեռ ամենապահանջկոտ օգտատերերի փոքր խումբն ապահովում է ռեսուրսների հիմնական բեռը:",
+        "source": 18,
+        "link": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Mozilla-ն հայտնաբերել է Firefox-ի բագեր ԱԲ-ի միջոցով",
+        "summary": "Mozilla-ն հայտարարել է, որ GPT-6 Cyber մոդելի օգնությամբ մոտ երեք շաբաթվա ընթացքում հայտնաբերել է Firefox բրաուզերի 146 սխալներ, որոնք հետագայում ստուգվել են ինժեներների կողմից:",
+        "source": 32,
+        "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+        "outlet": "OpenAI"
+      }
+    ],
+    "releases": [
+      {
+        "name": "GPT-6.3 Astra",
+        "note": "OpenAI-ի նոր ֆլագմանային մոդել՝ ուղղակի աուդիո-վիդեո մշակման հնարավորությամբ"
+      },
+      {
+        "name": "Midjourney V9",
+        "note": "Նկարների գեներացման թարմացված մոդել՝ բարելավված մտածողության ռեժիմով և վեբ ինտերֆեյսով"
+      }
+    ],
+    "trending": [
+      "Qwen/Qwen4-35B-A3B",
+      "ideogram-ai/Ideogram-4.6-dev",
+      "baidu/Unlimited-SVG"
+    ]
   }
 ]
