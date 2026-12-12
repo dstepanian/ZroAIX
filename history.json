@@ -15894,5 +15894,58 @@
       "ideogram-ai/Ideogram-4.6-dev",
       "baidu/Unlimited-SVG"
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "ts": 1797109977565,
+    "overview": "Արհեստական բանականության ոլորտում շարունակվում են քննարկվել առաջատար լաբորատորիաների ֆինանսական և տվյալների մատակարարման մարտահրավերները, մինչդեռ կարգավորող մարմիններն ուժեղացնում են անվտանգության վերահսկողությունը:",
+    "items": [
+      {
+        "headline": "OpenAI-ի եկամուտների աճի դանդաղումը",
+        "summary": "Ըստ հաղորդումների՝ OpenAI-ը նոյեմբերին չի կատարել իր հիմնական եկամտային թիրախները՝ հիմնականում կապված նոր մոդելի թողարկման հետ:",
+        "source": 18,
+        "link": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "ԱԲ անվտանգության նոր ուղեցույցներ Մեծ Բրիտանիայում",
+        "summary": "Մեծ Բրիտանիայի ԱԲ անվտանգության ինստիտուտը հրապարակել է առաջին տեխնիկական ուղեցույցները առաջատար մոդելների մշակողների համար:",
+        "source": 9,
+        "link": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "ԱԲ գործակալների ձախողումը բիզնես թեստում",
+        "summary": "Փորձարկումը ցույց է տվել, որ առաջատար ԱԲ գործակալները չեն կարողացել շահութաբեր դարձնել իրենց ստեղծած փոքր ձեռնարկությունները:",
+        "source": 17,
+        "link": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Ընդհանուր տվյալների մատակարարներ ԱԲ լաբորատորիաների համար",
+        "summary": "Ուսումնասիրությունը բացահայտել է, որ OpenAI-ը, Google-ը և Anthropic-ը կախված են տվյալների մատակարարների միևնույն փոքր խմբից:",
+        "source": 15,
+        "link": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Տեսախաղերով կիբերհարձակումների զսպում",
+        "summary": "Հետազոտողները ցույց են տվել, որ տեսախաղերը կարող են ժամանակավորապես շեղել ԱԲ գործակալներին կիբերհարձակումներ իրականցնելիս:",
+        "source": 2,
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+        "outlet": "The Verge"
+      }
+    ],
+    "releases": [
+      {
+        "name": "Molmo 3",
+        "note": "Բաց կոդով տեսողական մոդել 3D տարածական ըմբռնման համար"
+      }
+    ],
+    "trending": [
+      "Qwen/Qwen4-35B-A3B",
+      "ideogram-ai/Ideogram-4.6-dev",
+      "CohereLabs/cohere-transcribe-2.0"
+    ]
   }
 ]
