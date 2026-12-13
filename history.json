@@ -15947,5 +15947,53 @@
       "ideogram-ai/Ideogram-4.6-dev",
       "CohereLabs/cohere-transcribe-2.0"
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "ts": 1797194044997,
+    "overview": "Վերջին 24 ժամվա ընթացքում արհեստական բանականության ոլորտում առանձնացել են NVIDIA-ի կոդերի վերակառուցման նոր գործակալների ներդրումը, OpenAI-ի կողմից մաթեմատիկական բարդ հիպոթեզի ապացույցի հրապարակումը և Anthropic-ի լայնածավալ հետազոտությունը օգտատերերի՝ ԱԲ-ից կախվածության վերաբերյալ:",
+    "items": [
+      {
+        "headline": "Anthropic-ի հարցումը՝ ԱԲ-ից կախվածության մասին",
+        "summary": "Anthropic-ի անցկացրած հարցման արդյունքում հարյուր հազարավոր օգտատերեր մտահոգություն են հայտնել արհեստական բանականությունից չափազանց մեծ կախվածություն ունենալու և ինքնուրույն մտածելու ունակությունը կորցնելու վերաբերյալ։",
+        "source": 3,
+        "link": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "NVIDIA-ի Nanolize-ը վերակառուցում է ծրագրային կոդը",
+        "summary": "NVIDIA Research-ը ներկայացրել է Nanolize մեթոդը, որն ԱԲ գործակալների միջոցով վերակառուցում է բարդ ծրագրային նախագծերը՝ զգալիորեն կրճատելով կոդի ծավալը և պահպանելով լիարժեք ֆունկցիոնալությունը։",
+        "source": 8,
+        "link": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "GPT-6.3 Astra-ն աշխատել է միկրոֆիլմերի սկաների հետ",
+        "summary": "Փորձարկման ընթացքում OpenAI-ի GPT-6.3 Astra համակարգը հաջողությամբ ինքնուրույն յուրացրել է միկրոֆիլմերի սկաների կառավարումը և թվայնացրել արխիվային փաստաթղթերը։",
+        "source": 11,
+        "link": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "OpenAI-ի նոր մաթեմատիկական հրապարակումները",
+        "summary": "OpenAI-ը հրապարակել է 12 նոր մաթեմատիկական ձեռագիր, այդ թվում՝ ընդլայնված Ռիմանի հիպոթեզի առաջարկվող ապացույցը, որը մասնագետների շրջանում տարաբնույթ արձագանքներ է առաջացրել։",
+        "source": 15,
+        "link": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Կազմակերպչական սկզբունքներն ԱԲ գործակալների համար",
+        "summary": "Սթենֆորդի հետազոտողները պարզել են, որ մարդկային կառավարման և կազմակերպչական հետազոտությունների սկզբունքների կիրառումն զգալիորեն բարելավում է ԱԲ գործակալների թիմերի աշխատանքի արդյունավետությունը։",
+        "source": 16,
+        "link": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+        "outlet": "The Decoder"
+      }
+    ],
+    "releases": [],
+    "trending": [
+      "Qwen/Qwen4-35B-A3B",
+      "ideogram-ai/Ideogram-4.6-dev",
+      "CohereLabs/cohere-transcribe-2.0"
+    ]
   }
 ]
