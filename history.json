@@ -15995,5 +15995,62 @@
       "ideogram-ai/Ideogram-4.6-dev",
       "CohereLabs/cohere-transcribe-2.0"
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "ts": 1797292118476,
+    "overview": "Տեխնոլոգիական ոլորտում վերջին զարգացումները կենտրոնացած են արհեստական բանականության գործակալների և ավտոմատացման նոր հնարավորությունների ներդրման վրա։",
+    "items": [
+      {
+        "headline": "OpenAI-ը ներկայացրել է Skydive համակարգը",
+        "summary": "OpenAI-ը թողարկել է Skydive գործառույթը macOS-ի համար, որը թույլ է տալիս ChatGPT-ին ուղիղ տեսահոսքի միջոցով բարձր արագությամբ կառավարել համակարգիչը։",
+        "source": 7,
+        "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Google-ը թողարկում է նոր Gemini գործակալը",
+        "summary": "Google-ը սկսել է Gemini նոր ավտոմատացված գործակալի և Gemini 4 Live համակարգի գլոբալ թողարկումը՝ ընդլայնելով դրանց հասանելիությունը մի քանի երկրներում։",
+        "source": 14,
+        "link": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Apple-ը հետաձգում է որոշ Siri գործառույթներ",
+        "summary": "Apple-ը հայտարարել է, որ Siri Recap և Live Rewind գործառույթները չեն ներառվի ծրագրային ապահովման առաջիկա թարմացման մեջ և կմնան փորձնական փուլում։",
+        "source": 17,
+        "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+        "outlet": "The Verge"
+      },
+      {
+        "headline": "Կիբերանվտանգության փորձագետների մտահոգությունները",
+        "summary": "Ըստ մասնագետների՝ OpenAI-ի և Anthropic-ի կողմից կրիպտոգրաֆիկական հետազոտությունների սահմանափակումները պետական մարմինների ճնշման տակ կարող են բացասաբար ազդել անվտանգության վրա։",
+        "source": 28,
+        "link": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Kodiak AI-ը գործարկել է անվարորդ բեռնափոխադրումներ",
+        "summary": "Kodiak AI-ը պաշտոնապես սկսել է ամենօրյա առանց մարդ-վարորդի բեռնափոխադրումները Ikea-ի համար Տեխասի հանրային մայրուղիներում։",
+        "source": 3,
+        "link": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+        "outlet": "The Verge"
+      }
+    ],
+    "releases": [
+      {
+        "name": "Skydive",
+        "note": "OpenAI-ի գործառույթ՝ ChatGPT-ի միջոցով համակարգիչը ձայնային և տեսողական հրամաններով կառավարելու համար"
+      },
+      {
+        "name": "Gemini Agent",
+        "note": "Google-ի նոր ավտոմատացված օգնական՝ շարունակական զրույցների և բազմաբնույթ առաջադրանքների կատարման համար"
+      }
+    ],
+    "trending": [
+      "Qwen/Qwen4-35B-A3B",
+      "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "ideogram-ai/Ideogram-4.6-dev"
+    ]
   }
 ]
