@@ -16052,5 +16052,62 @@
       "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "ideogram-ai/Ideogram-4.6-dev"
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "ts": 1797385350363,
+    "overview": "Տեխնոլոգիական ոլորտում շարունակվում են առաջադեմ արհեստական բանականության գործիքների գործարկումները, մինչդեռ կարգավորող մարմինները և հետազոտողները ուշադրություն են դարձնում անվտանգության և շուկայական մրցակցության խնդիրներին:",
+    "items": [
+      {
+        "headline": "Google-ի համակարգչային գործիքը Mac-ում անվճար է",
+        "summary": "Google-ը հայտարարել է, որ Gemini-ի համակարգչից օգտվելու հնարավորությունն այժմ անվճար է Mac օգտատերերի համար՝ թույլ տալով ավտոմատացնել առօրյա խնդիրները:",
+        "source": 8,
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+        "outlet": "The Verge"
+      },
+      {
+        "headline": "The New York Times-ը պայմանագիր է կնքել Google-ի հետ",
+        "summary": "The New York Times հրատարակությունը բազմամյա բովանդակության լիցենզավորման համաձայնագիր է ստորագրել Google-ի հետ՝ թույլ տալով օգտագործել իր նյութերը ԱԲ մոդելների մարզման համար:",
+        "source": 10,
+        "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+        "outlet": "The Verge"
+      },
+      {
+        "headline": "Anthropic-ը մերժել է խորհրդարանի հարցումը",
+        "summary": "Ինչպես հաղորդվում է, Anthropic-ը կրկին մերժել է Մեծ Բրիտանիայի խորհրդարանի պահանջը՝ տրամադրելու METR-ի անվտանգության զեկույցի չխմբագրված տարբերակը:",
+        "source": 14,
+        "link": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "DeepSeek-ի նոր մոդելը գերազանցել է մրցակիցներին",
+        "summary": "DeepSeek-ի նորացված մոդելը առաջատար դիրք է գրավել Blackbox Arena վարկանիշային աղյուսակում՝ բարձր արդյունքներ ցույց տալով հակերային առաջադրանքներում:",
+        "source": 24,
+        "link": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "NVIDIA-ն ժամանակավորապես կասեցրել է չիպերի մատակարարումը",
+        "summary": "Ըստ տեղեկությունների՝ NVIDIA-ն առժամանակ դադարեցրել է որոշ ԱԲ չիպերի արտահանումը Չինաստան՝ չնայած գործող ԱՄՆ օրենսդրությանը համապատասխանելուն:",
+        "source": 36,
+        "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+        "outlet": "TechCrunch"
+      }
+    ],
+    "releases": [
+      {
+        "name": "Lyria 4",
+        "note": "Երաժշտական ստեղծագործության ԱԲ գեներացման նոր մոդել"
+      },
+      {
+        "name": "Kling 4.5 Preview",
+        "note": "Մինչև 45 վայրկյան տևողությամբ տեսանյութեր ստեղծող ԱԲ մոդել"
+      }
+    ],
+    "trending": [
+      "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "Qwen/Qwen4-35B-A3B",
+      "ideogram-ai/Ideogram-4.6-dev"
+    ]
   }
 ]
