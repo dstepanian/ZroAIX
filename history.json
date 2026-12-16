@@ -16055,8 +16055,8 @@
   },
   {
     "date": "2026-12-16",
-    "ts": 1797385350363,
-    "overview": "Տեխնոլոգիական ոլորտում շարունակվում են առաջադեմ արհեստական բանականության գործիքների գործարկումները, մինչդեռ կարգավորող մարմինները և հետազոտողները ուշադրություն են դարձնում անվտանգության և շուկայական մրցակցության խնդիրներին:",
+    "ts": 1797438451791,
+    "overview": "Այսօրվա տեխնոլոգիական նորությունները կենտրոնացած են արհեստական ​​ինտելեկտի (AI) զարգացման և դրա հետ կապված մարտահրավերների վրա՝ մոդելների արագ առաջընթացից մինչև անվտանգության և գաղափարական մտահոգություններ։ Միևնույն ժամանակ, նշվում է նաև AI-ի կողմից ինտերնետի մեծ մասի զբաղեցումը։",
     "items": [
       {
         "headline": "Google-ի համակարգչային գործիքը Mac-ում անվճար է",
@@ -16092,6 +16092,48 @@
         "source": 36,
         "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
         "outlet": "TechCrunch"
+      },
+      {
+        "headline": "OpenAI-ը զգուշացնում է մարդկային գործակալության կորստի մասին",
+        "summary": "OpenAI-ը քաղաքականության փաստաթղթում զգուշացնում է, որ մարդիկ կարող են աստիճանաբար կորցնել ինքնուրույն մտածելու և գործելու ունակությունը՝ AI-ից կախվածության պատճառով, և առաջարկում է անհրաժեշտության դեպքում դանդաղեցնել զարգացումը՝ մարդկային ըմբռնումը պահպանելու համար։",
+        "source": 1,
+        "link": "https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Չորս նահանգներ հայց են ներկայացրել AI ընկերությունների դեմ",
+        "summary": "Չորս նահանգներ հայց են ներկայացրել OpenAI, Anthropic, Google, Meta և SpaceX ընկերությունների դեմ՝ փորձելով դադարեցնել աճող հզոր AI մոդելների մշակումը, որոնք, ըստ նրանց, սպառնում են հանրային անվտանգությանը։",
+        "source": 19,
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+        "outlet": "The Verge"
+      },
+      {
+        "headline": "Adobe-ն թույլ կտա անջատել generative AI-ը Photoshop-ում և Lightroom-ում",
+        "summary": "Adobe-ն ներկայացնում է նոր կարգավորում, որը թույլ կտա օգտատերերին անջատել բոլոր generative AI գործառույթները Creative Cloud-ի հավելվածներում, ինչպիսիք են Photoshop-ը և Lightroom-ը, ի պատասխան ստեղծագործողների կողմից տեխնոլոգիայի օգտագործման վերաբերյալ ավելի շատ վերահսկողության և թափանցիկության պահանջների։",
+        "source": 5,
+        "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+        "outlet": "The Verge"
+      },
+      {
+        "headline": "Ինտերնետի բոտերի գերակշռությունը",
+        "summary": "Ըստ Cloudflare-ի վերջին տարեկան զեկույցի, բոտերն առաջին անգամ գերազանցել են մարդկանց թվաքանակով ինտերնետում, ինչը հանգեցնում է ավելի բանուկ, բայց միևնույն ժամանակ ավելի «միայնակ» զգացողության։",
+        "source": 16,
+        "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+        "outlet": "MIT Tech Review"
+      },
+      {
+        "headline": "Blacklight Science-ը AI-ով հայտնաբերել է ավելի քան 500 կեղծ հետազոտական ​​հոդված",
+        "summary": "Blacklight Science-ը AI-ի միջոցով հայտնաբերել է ավելի քան 500 հետազոտական ​​հոդված, որոնք պատահական թվերի գեներատորի տվյալները ներկայացրել են որպես իրական չափումներ, ներառյալ Նոբելյան մրցանակակիր Դևիդ Բեյքերի Nature-ում հրապարակված մի ուսումնասիրություն։",
+        "source": 8,
+        "link": "https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Google-ի Lyria 4-ը թույլ է տալիս ստեղծել երաժշտություն կիթառի ռիֆերից",
+        "summary": "Google Deepmind-ը թողարկել է Lyria 4 նոր AI երաժշտական ​​մոդելը, որը թույլ է տալիս օգտատերերին խմբագրել երգի առանձին հատվածներ, բառեր և стемы՝ օգտագործելով տեքստային հրամաններ՝ առանց ամբողջ թրեքը վերաձայնագրելու, ինչպես նաև օգտագործել սեփական ձայնագրությունները, օրինակ՝ կիթառի ռիֆերը, որպես մեկնարկային կետ։",
+        "source": 26,
+        "link": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
+        "outlet": "The Decoder"
       }
     ],
     "releases": [
