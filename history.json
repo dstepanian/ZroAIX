@@ -16208,5 +16208,58 @@
       "Qwen/Qwen4-35B-A3B",
       "ACE-Music/ACE-Music-V1-Flash"
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "ts": 1797538019460,
+    "overview": "Արհեստական բանականության ոլորտում շարունակվում են առաջատար մոդելների հնարավորությունների ընդլայնման և կիբերանվտանգության նոր մարտահրավերների քննարկումները: Միաժամանակ, կարևոր զարգացումներ են գրանցվում ռոբոտատեխնիկայի և գիտական հետազոտությունների ավտոմատացման ուղղությամբ:",
+    "items": [
+      {
+        "headline": "Anthropic-ը ներկայացրել է Quick Write գործառույթը",
+        "summary": "Anthropic ընկերությունը Claude ծրագրում թողարկել է նոր բետա գործառույթ, որը թույլ է տալիս օգտատերերին ձայնային հրամաններով տեքստ մուտքագրել համակարգչային տարբեր հավելվածներում:",
+        "source": 1,
+        "link": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Արհեստական բանականությունը հայտնաբերել է Շեքսպիրի փաստաթուղթը",
+        "summary": "Հետազոտողը Claude և GPT մոդելների միջոցով թվայնացված արխիվներում հայտնաբերել է Վիլյամ Շեքսպիրին առնչվող մինչև այժմ անհայտ 1593 թվականի դատական փաստաթուղթ:",
+        "source": 28,
+        "link": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Mistral-ը թողարկել է բաց քաշով նոր մոդելներ",
+        "summary": "Ֆրանսիական Mistral արհեստական բանականության ստարտափը ներկայացրել է երկու նոր փոքր և արդյունավետ բաց մոդել, որոնք մրցակցում են չինական այլընտրանքների հետ:",
+        "source": 11,
+        "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+        "outlet": "TechCrunch"
+      },
+      {
+        "headline": "Physical Intelligence-ը ցուցադրել է նոր ռոբոտատեխնիկական մոդել",
+        "summary": "Physical Intelligence ընկերությունը ներկայացրել է π1 ռոբոտային մոդելը, որը կարող է կատարել մինչև յոթ րոպե տևողությամբ համակցված առաջադրանքներ:",
+        "source": 29,
+        "link": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Զգուշացումներ արհեստական բանականությամբ կիբերհարձակումների մասին",
+        "summary": "Ինչպես հաղորդվում է, ԱՄՆ-ում պետական և մասնավոր հատվածները շարունակում են բախվել արհեստական բանականության միջոցով իրականացվող կիբերհարձակումների հետևանքներին:",
+        "source": 4,
+        "link": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/",
+        "outlet": "The Decoder"
+      }
+    ],
+    "releases": [
+      {
+        "name": "Quick Write",
+        "note": "Claude ծրագրի ձայնային մուտքագրման գործառույթ"
+      }
+    ],
+    "trending": [
+      "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "Qwen/Qwen4-35B-A3B",
+      "ACE-Music/ACE-Music-V1-Flash"
+    ]
   }
 ]
