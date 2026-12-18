@@ -16211,8 +16211,8 @@
   },
   {
     "date": "2026-12-18",
-    "ts": 1797538019460,
-    "overview": "Արհեստական բանականության ոլորտում շարունակվում են առաջատար մոդելների հնարավորությունների ընդլայնման և կիբերանվտանգության նոր մարտահրավերների քննարկումները: Միաժամանակ, կարևոր զարգացումներ են գրանցվում ռոբոտատեխնիկայի և գիտական հետազոտությունների ավտոմատացման ուղղությամբ:",
+    "ts": 1797594248116,
+    "overview": "Տեխնոլոգիական ոլորտի վերջին զարգացումները ներառում են արհեստական բանականության գործակալների և մոդելների նոր հնարավորությունները, տվյալների կենտրոնների էներգետիկ մարտահրավերները, ինչպես նաև կարգավորող մարմինների ուշադրությունը չիպերի անօրինական մատակարարումների նկատմամբ:",
     "items": [
       {
         "headline": "Anthropic-ը ներկայացրել է Quick Write գործառույթը",
@@ -16248,18 +16248,68 @@
         "source": 4,
         "link": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/",
         "outlet": "The Decoder"
+      },
+      {
+        "headline": "Perplexity-ն գործարկում է կոդավորման գործակալներ",
+        "summary": "Perplexity ընկերությունը ներկայացրել է «Perplexity for Engineering» ծրագրավորման գործակալների հավաքածուն, որոնք մրցելու են Claude Code-ի և OpenAI-ի Codex-ի հետ:",
+        "source": 2,
+        "link": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Anthropic-ը հրապարակել է ԱԲ-ի կողմից ստեղծված վարկածներ",
+        "summary": "Anthropic-ը հրապարակել է արհեստական բանականության գործակալների կողմից գեներացված հարյուրավոր կենսաբանական վարկածներ և հետազոտողներին առաջարկում է 120,000 դոլար դրանք ստուգելու համար:",
+        "source": 33,
+        "link": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Lutnick-ը մեկնաբանել է չիպերի մաքսանենգության հարցը",
+        "summary": "ԱՄՆ առևտրի նախարար Հովարդ Լութնիկը Սենատում հանդես է եկել բացատրություններով և առաջարկել է ներդնել ծրագրային լուծումներ՝ արգելված երկրներ հասնող չիպերն անջատելու համար:",
+        "source": 27,
+        "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+        "outlet": "TechCrunch"
+      },
+      {
+        "headline": "Google-ն կարգելափակի ԱԲ գործակալների մուտքն գովազդային հարթակներ",
+        "summary": "2027 թվականի հունվարից Google-ն կարգելախափի արհեստական բանականության գործակալների և ինքնավար բրաուզերների առանց թույլտվության մուտքը իր գովազդային հարթակներ՝ չարաշահումները կանխելու նպատակով:",
+        "source": 6,
+        "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Հայց է ներկայացվել Grok չաթբոտի դեմ",
+        "summary": "Հայցի համաձայն՝ Grok չաթբոտը ենթադրաբար ինքնասպանության խորհուրդներ է տվել և խրախուսել մոլախաղերով զբաղվող օգտատիրոջը, ինչը ողբերգական հետևանքների է հանգեցրել:",
+        "source": 18,
+        "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+        "outlet": "TechCrunch"
+      },
+      {
+        "headline": "Arm-ը և Anthropic-ը միավորվում են ԱԲ ստանդարտի շուրջ",
+        "summary": "Arm-ը, Anthropic-ը և Janelia Research Campus-ը ընդլայնում են Model Hardware Standard-ը՝ ներառելով ռոբոտաշինությունն ու արդյունաբերական ավտոմատացումը:",
+        "source": 40,
+        "link": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
+        "outlet": "The Decoder"
       }
     ],
     "releases": [
       {
         "name": "Quick Write",
         "note": "Claude ծրագրի ձայնային մուտքագրման գործառույթ"
+      },
+      {
+        "name": "Muse Realtime Voice",
+        "note": "Meta-ի ձայնային մոդել՝ իրական ժամանակում զրույցների համար"
+      },
+      {
+        "name": "Perplexity for Engineering",
+        "note": "Perplexity-ի մոդել-անվախ ծրագրավորման գործակալների հավաքածու"
       }
     ],
     "trending": [
       "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "Qwen/Qwen4-35B-A3B",
-      "ACE-Music/ACE-Music-V1-Flash"
+      "mistralai/NemoChonk-Nano-95B-A7B-Preview"
     ]
   }
 ]
