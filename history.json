@@ -16311,5 +16311,62 @@
       "Qwen/Qwen4-35B-A3B",
       "mistralai/NemoChonk-Nano-95B-A7B-Preview"
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "ts": 1797624778473,
+    "overview": "Արհեստական բանականության ոլորտում շարունակվում են առաջատար մոդելների և գործառույթների թողարկումները, մինչդեռ կարգավորող մարմինները և հետազոտողները ուշադրություն են դարձնում անվտանգությանն ու հնարավոր ռիսկերին:",
+    "items": [
+      {
+        "headline": "Microsoft-ը փոխել է կվանտային անվտանգության ժամկետները",
+        "summary": "Microsoft-ը մինչև 2027 թվականի վերջն է տեղափոխել կվանտային անվտանգության անցնելու իր ժամկետը՝ պատճառաբանելով ԱԲ-ի հետ կապված հնարավոր ռիսկերը:",
+        "source": 1,
+        "link": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Google-ը թողարկել է Gemini Helium մոդելը",
+        "summary": "Google-ը ներկայացրել է Gemini Helium արագ և մատչելի ԱԲ մոդելը, որը նախատեսված է ամենօրյա աշխատանքների և գործակալների համար:",
+        "source": 3,
+        "link": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "OpenAI-ն թողարկել է GPT-Live-1.2-ը տեսահզորությամբ",
+        "summary": "OpenAI-ն ներկայացրել է GPT-Live-1.2 ձայնային մոդելը, որն ունակ է իրական ժամանակում մշակել նաև ուղիղ տեսահոսք:",
+        "source": 5,
+        "link": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Բրիտանական խորհրդարանը ճնշում է գործադրում Anthropic-ի վրա",
+        "summary": "Մեծ Բրիտանիայի խորհրդարանի հանձնաժողովը պահանջում է Anthropic-ից տրամադրել անվտանգության փակ զեկույցը:",
+        "source": 11,
+        "link": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Anthropic-ը գրանտներ է առաջարկում կենսաբանական հետազոտությունների համար",
+        "summary": "Anthropic-ը հատկացնում է մինչև 100 միլիոն դոլար գիտնականներին՝ Claude-ի միջոցով ստացված կենսաբանական վարկածները ստուգելու համար:",
+        "source": 6,
+        "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+        "outlet": "Ars Technica"
+      }
+    ],
+    "releases": [
+      {
+        "name": "Gemini Helium",
+        "note": "Google-ի նոր արագ և մատչելի ԱԲ մոդել"
+      },
+      {
+        "name": "GPT-Live-1.2",
+        "note": "OpenAI-ի ձայնային և տեսահոսք մշակող մոդել"
+      }
+    ],
+    "trending": [
+      "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "Qwen/Qwen4-35B-A3B",
+      "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+    ]
   }
 ]
