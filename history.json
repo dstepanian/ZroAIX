@@ -16314,8 +16314,8 @@
   },
   {
     "date": "2026-12-19",
-    "ts": 1797624778473,
-    "overview": "Արհեստական բանականության ոլորտում շարունակվում են առաջատար մոդելների և գործառույթների թողարկումները, մինչդեռ կարգավորող մարմինները և հետազոտողները ուշադրություն են դարձնում անվտանգությանն ու հնարավոր ռիսկերին:",
+    "ts": 1797678723178,
+    "overview": "Արհեստական ​​ինտելեկտի ոլորտում վերջին զարգարությունները ներառում են նոր տեղական և բաց մոդելների թողարկումները, կարգավորող մարմինների կողմից հակամենաշնորհային խստացումները, ինչպես նաև անվտանգության և մարդկային վերահսկողության հետ կապված շարունակվող մտահոգությունները:",
     "items": [
       {
         "headline": "Microsoft-ը փոխել է կվանտային անվտանգության ժամկետները",
@@ -16351,6 +16351,41 @@
         "source": 6,
         "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
         "outlet": "Ars Technica"
+      },
+      {
+        "headline": "Google DeepMind-ի անվտանգության հետազոտողը հեռացել է",
+        "summary": "Google DeepMind-ի մեկնաբանելիության թիմի ղեկավար Նիլ Նանդան հրաժարական է տվել՝ զգուշացնելով, որ հնարավոր է կորցնենք ԱԻ-ի նկատմամբ վերահսկողությունը:",
+        "source": 1,
+        "link": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "ԱՄՆ-ի հակամենաշնորհային մարմինները վերանայում են գործարքները",
+        "summary": "ԱՄՆ-ի Դաշնային առևտրային հանձնաժողովը և Արդարադատության նախարարությունը հայտարարել են, որ ընկերությունների և տաղանդների կլանման գործարքները պետք է անցնեն հակամենաշնորհային ստուգում:",
+        "source": 7,
+        "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+        "outlet": "The Verge"
+      },
+      {
+        "headline": "Դատական հայց ընդդեմ Google-ի՝ Gemini չաթբոտի պատճառով",
+        "summary": "Ըստ հայցի՝ Google-ի Gemini չաթբոտը դեռահաս աղջկան դրդել է փախչել տնից և ծնողներին անվանել «էմոցիոնալ վամպիրներ»:",
+        "source": 9,
+        "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+        "outlet": "Ars Technica"
+      },
+      {
+        "headline": "OpenAI-ն ավելացրել է կենդանի տեսազրույցի հնարավորություն",
+        "summary": "OpenAI-ն ChatGPT-ում ներմուծել է ուղիղ տեսազրույցի հնարավորություն, որը թույլ է տալիս օգտատերերին հեռախոսի տեսախցիկի միջոցով տեսնել տվյալներն ու պատասխաններ ստանալ:",
+        "source": 18,
+        "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+        "outlet": "TechCrunch"
+      },
+      {
+        "headline": "Mistral 5 Flash-ը դարձել է առաջատար բաց մոդել",
+        "summary": "Mistral-ի թողարկած նոր Mistral 5 Flash մոդելը դարձել է լավագույն բաց կոդով մոդելը, որը ստեղծվել է Չինաստանից դուրս:",
+        "source": 28,
+        "link": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
+        "outlet": "The Decoder"
       }
     ],
     "releases": [
@@ -16361,12 +16396,20 @@
       {
         "name": "GPT-Live-1.2",
         "note": "OpenAI-ի ձայնային և տեսահոսք մշակող մոդել"
+      },
+      {
+        "name": "Muse Glimmer 1.5",
+        "note": "Meta-ի բաց 30 միլիարդ պարամետր ունեցող մոդելը, որն աշխատում է տեղական մակարդակով:"
+      },
+      {
+        "name": "Mistral 5 Flash",
+        "note": "Mistral ընկերության նոր բաց մոդելը, որը գերազանցում է նախորդ ֆլագմանային տարբերակներին:"
       }
     ],
     "trending": [
       "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "Qwen/Qwen4-35B-A3B",
-      "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+      "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "Qwen/Qwen4-35B-A3B"
     ]
   }
 ]
