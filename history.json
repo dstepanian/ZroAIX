@@ -16314,8 +16314,8 @@
   },
   {
     "date": "2026-12-19",
-    "ts": 1797678723178,
-    "overview": "Արհեստական ​​ինտելեկտի ոլորտում վերջին զարգարությունները ներառում են նոր տեղական և բաց մոդելների թողարկումները, կարգավորող մարմինների կողմից հակամենաշնորհային խստացումները, ինչպես նաև անվտանգության և մարդկային վերահսկողության հետ կապված շարունակվող մտահոգությունները:",
+    "ts": 1797708286029,
+    "overview": "Արհեստական բանականության ոլորտում շարունակվում են կարևոր իրադարձությունները. ընկերությունները ներկայացնում են նոր գործիքներ ու մոդելներ, մինչդեռ հետազոտողները բարձրաձայնում են անվտանգության և վերահսկողության հետ կապված մտահոգությունները:",
     "items": [
       {
         "headline": "Microsoft-ը փոխել է կվանտային անվտանգության ժամկետները",
@@ -16386,6 +16386,41 @@
         "source": 28,
         "link": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
         "outlet": "The Decoder"
+      },
+      {
+        "headline": "OpenAI-ը թողարկել է Skydive համակարգը",
+        "summary": "OpenAI-ը ներկայացրել է Skydive գործիքը, որը թույլ է տալիս ChatGPT-ին կառավարել համակարգիչները ուղիղ տեսահոսքի միջոցով:",
+        "source": 5,
+        "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Anthropic-ը ստեղծել է Rattle լեզուն",
+        "summary": "Anthropic-ը մշակել է Rust-ի վրա հիմնված Rattle ծրագրավորման լեզուն՝ մեքենայական մակարդակով կոդի ճշգրտությունը ստուգելու համար:",
+        "source": 6,
+        "link": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "OpenAI-ի և Anthropic-ի անվտանգության չափանիշները",
+        "summary": "Նախկին հետազոտողների հայտարարությունների համաձայն՝ OpenAI-ը և Anthropic-ը մրցակցային ճնշման տակ թուլացրել են անվտանգության չափանիշները:",
+        "source": 12,
+        "link": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Meta-ի ներկայացրել է Muse Glimmer 1.5-ը",
+        "summary": "Meta-ն թողարկել է Muse Glimmer 1.5 բաց մոդելը, որն աշխատում է տեղային սարքերում և նախատեսված է արդյունավետ կոդավորման համար:",
+        "source": 14,
+        "link": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "ԱՄՆ ոստիկանության կողմից ԱԲ-ի կիրառումը",
+        "summary": "ԱՄՆ որոշ ոստիկանական բաժանմունքներ արհեստական բանականության միջոցով արագորեն համեմատում են գնդակների պարկուճները, ինչը, սակայն, առաջացնում է փորձագետների մտահոգությունները:",
+        "source": 11,
+        "link": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/",
+        "outlet": "The Decoder"
       }
     ],
     "releases": [
@@ -16404,6 +16439,10 @@
       {
         "name": "Mistral 5 Flash",
         "note": "Mistral ընկերության նոր բաց մոդելը, որը գերազանցում է նախորդ ֆլագմանային տարբերակներին:"
+      },
+      {
+        "name": "Skydive",
+        "note": "ChatGPT-ի համակարգչի կառավարման գործիք տեսահոսքի միջոցով"
       }
     ],
     "trending": [
