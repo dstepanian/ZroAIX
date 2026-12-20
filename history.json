@@ -16450,5 +16450,53 @@
       "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "Qwen/Qwen4-35B-A3B"
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "ts": 1797765644897,
+    "overview": "Այս օրվա տեխնոլոգիական լուրերը ներառում են արհեստական բանականության կիրառման նոր մարտահրավերները, անվտանգության և հետազոտական սահմանափակումների շուրջ քննարկումները, ինչպես նաև կառավարման և գլոբալ մրցակցության նոր զարգացումները:",
+    "items": [
+      {
+        "headline": "OpenAI-ի մաթեմատիկական հաջողությունը",
+        "summary": "OpenAI-ը հայտարարել է, որ իր ներքին արհեստական բանականության մոդելը ստեղծել է մաթեմատիկական հազարամյակի չլուծված խնդիրներից մեկի ապացույցը, որը դեռևս չի անցել գործընկերային գրախոսություն:",
+        "source": 1,
+        "link": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Anthropic-ի AI գործակալների արդյունավետությունը",
+        "summary": "Anthropic-ի հրապարակած հետազոտության համաձայն՝ Claude-ի վրա հիմնված պարզ AI գործակալները գերազանցել են ավանդական վերլուծական գործիքներին ծրագրային ապահովման տրամաբանական սխալների հայտնաբերման հարցում:",
+        "source": 3,
+        "link": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "FAA-ի աշխատակցի մտահոգությունները AI-ի վերաբերյալ",
+        "summary": "ԱՄՆ Դաշնային ավիացիա վարչության (FAA) աշխատակիցը հայտարարել է, որ SMART համակարգի արագ ներդրումը շփոթություն և դժգոհություն է առաջացրել կարգավորողների շրջանում:",
+        "source": 6,
+        "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+        "outlet": "TechCrunch"
+      },
+      {
+        "headline": "Չինաստանի համաշխարհային AI կազմակերպությունը",
+        "summary": "Շանհայում պաշտոնապես սկսել է գործել Չինաստանի նախաձեռնած «Համաշխարհային AI համագործակցության կազմակերպությունը», որի նպատակն է աջակցել անդամ երկրներին մոդելների մարզման և բաց կոդով էկոհամակարգերի զարգացման գործում:",
+        "source": 2,
+        "link": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Anthropic-ի նոր սահմանափակումները",
+        "summary": "Anthropic-ը մտադիր է արգելել հանրությանը հասանելի Claude օգտատերերին զբաղվել լայնածավալ լեզվական մոդելների նախնական մարզման հետազոտություններով, մինչդեռ ընկերության սեփական լաբորատորիաները նման սահմանափակումներ չեն ունենա:",
+        "source": 16,
+        "link": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+        "outlet": "The Decoder"
+      }
+    ],
+    "releases": [],
+    "trending": [
+      "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "Qwen/Qwen4-35B-A3B"
+    ]
   }
 ]
