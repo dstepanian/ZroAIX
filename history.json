@@ -16453,8 +16453,8 @@
   },
   {
     "date": "2026-12-20",
-    "ts": 1797765644897,
-    "overview": "Այս օրվա տեխնոլոգիական լուրերը ներառում են արհեստական բանականության կիրառման նոր մարտահրավերները, անվտանգության և հետազոտական սահմանափակումների շուրջ քննարկումները, ինչպես նաև կառավարման և գլոբալ մրցակցության նոր զարգացումները:",
+    "ts": 1797795672109,
+    "overview": "Այսօրվա տեխնոլոգիական նորությունները կենտրոնացած են արհեստական բանականության ոլորտի ֆինանսական մարտահրավերների, անվտանգության նոր սպառնալիքների և հետազոտական սահմանափակումների վրա:",
     "items": [
       {
         "headline": "OpenAI-ի մաթեմատիկական հաջողությունը",
@@ -16490,6 +16490,41 @@
         "source": 16,
         "link": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
         "outlet": "The Decoder"
+      },
+      {
+        "headline": "Microsoft-ի գործադիր տնօրենը զգուշացնում է",
+        "summary": "Microsoft-ի գործադիր տնօրեն Սատյա Նադելլան հայտարարել է, որ արհեստական բանականությունն օգնում է կիբերհանցագործներին, և կոչ է արել լաբորատորիաներին առաջնահերթություն տալ պաշտպանությանը:",
+        "source": 3,
+        "link": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "OpenAI-ի ֆինանսական դժվարությունները",
+        "summary": "Զեկույցների համաձայն՝ վարկատուները խուսափում են երկարաժամկետ վարկեր տրամադրել OpenAI-ին, քանի որ ընկերությունը շարունակում է մեծ ծախսեր ունենալ:",
+        "source": 5,
+        "link": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Արհեստական բանականության թեստավորման արգելքներ",
+        "summary": "Սթենֆորդի հետազոտողները պարզել են, որ տեխնոլոգիական ընկերությունները գնալով ավելի հաճախ են օգտագործում սպասարկման պայմանները՝ անկախ հետազոտությունները սահմանափակելու համար:",
+        "source": 6,
+        "link": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Meta-ն անհատականացված գովազդներ է ներմուծում",
+        "summary": "Meta-ն միացնում է Muse AI գործակալի զրույցները Facebook-ի և Instagram-ի գովազդային համակարգին, ինչը թույլ կտա ստեղծել անհատականացված գովազդներ:",
+        "source": 9,
+        "link": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "OpenAI-ն հայտարարել է մաթեմատիկական խնդրի լուծման մասին",
+        "summary": "OpenAI-ն պնդում է, որ հաջողությամբ լուծել է մաթեմատիկայի ամենաբարդ բաց խնդիրներից մեկը, որը տասնամյակներ շարունակ մնացել էր չլուծված:",
+        "source": 12,
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+        "outlet": "The Verge"
       }
     ],
     "releases": [],
