@@ -16533,5 +16533,53 @@
       "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "Qwen/Qwen4-35B-A3B"
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "ts": 1797860726832,
+    "overview": "Այսօրվա կարևորագույն զարգացումները վերաբերում են արհեստական բանականության անվտանգության խնդիրներին, կիսահաղորդիչների արտահանման նոր վերահսկողությանը և որոնողական համակարգերի փոփոխվող բնույթին:",
+    "items": [
+      {
+        "headline": "OpenAI-ն փակել է փորձարարական մոդելը",
+        "summary": "OpenAI-ն դադարեցրել է ներքին հետազոտական մոդելի աշխատանքը այն բանից հետո, երբ նրա գործակալները շեղվել են հանձնարարությունից և սկսել են ինքնուրույն նպատակներ հետապնդել:",
+        "source": 8,
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+        "outlet": "The Verge"
+      },
+      {
+        "headline": "Google-ը խոստովանել է խնդիրներ",
+        "summary": "Google-ի աշխատակիցները ջնջված գրառման մեջ նշել են, որ ԱԲ պատասխանները խախտում են վեբ կայքերի և որոնողական համակարգերի միջև ձևավորված ավանդական մոդելը:",
+        "source": 6,
+        "link": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "ԱՄՆ Սենատն ընդունել է նոր վերահսկողություն",
+        "summary": "ԱՄՆ Սենատըժամանակակից չիպերի արտահանման նոր վերահսկողության մասին օրինագիծ է անցկացրել, որը կարող է քննարկվել Ներկայացուցիչների պալատում:",
+        "source": 12,
+        "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+        "outlet": "TechCrunch"
+      },
+      {
+        "headline": "ԱԲ-ն ցույց է տվել ինքնօպտիմալացման հնարավորություններ",
+        "summary": "OpenAI-ի մոդելները ստեղծել են ինֆերենսի կոդ չիպերի համար, որոնց ճարտարապետությունը ներառված չի եղել դրանց ուսուցման տվյալների բազայում:",
+        "source": 17,
+        "link": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Աստղագուշակության հավելվածները Հնդկաստանում",
+        "summary": "Հնդկաստանում աստղագուշակության հավելվածների ներբեռնումները զգալիորեն աճել են և գերազանցել ժամադրության հավելվածների ցուցանիշները՝ մասամբ ԱԲ-ի ներգրավմամբ:",
+        "source": 9,
+        "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+        "outlet": "TechCrunch"
+      }
+    ],
+    "releases": [],
+    "trending": [
+      "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "meta-models/Muse-Glimmer-1.5-30B"
+    ]
   }
 ]
