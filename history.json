@@ -16584,8 +16584,8 @@
   },
   {
     "date": "2026-12-22",
-    "ts": 1797893189220,
-    "overview": "Արհեստական բանականության ոլորտում շարունակվում են առաջատար մոդելների փակ թեստավորման և բացառիկ հասանելիության շուրջ բանավեճերը, մինչդեռ կարգավորող մարմինները խստացնում են տվյալների թափանցիկության պահանջները:",
+    "ts": 1797944883336,
+    "overview": "Տեխնոլոգիական ոլորտում ուշադրության կենտրոնում են առաջատար արհեստական բանականության լաբորատորիաների նոր մոդելների թողարկումները, կիբերանվտանգության մարտահրավերները և գաղտնիության ու կարգավորումների շուրջ ընթացող զարգացումները:",
     "items": [
       {
         "headline": "OpenAI-ը ներկայացրել է GPT-Ada մոդելը",
@@ -16621,6 +16621,48 @@
         "source": 6,
         "link": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
         "outlet": "The Decoder"
+      },
+      {
+        "headline": "Մալվերային արշավ հարձակվել է AI հարթակների վրա",
+        "summary": "Շուրջ 9,100 վնասաբեր հմտություններ են հայտնաբերվել AI գործակալների շտեմարանում, որոնք նպատակ ունեն գողանալ օգտատերերի գաղտնաբառերը և կրիպտոարժույթային տվյալները:",
+        "source": 7,
+        "link": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Կոնգրեսն ընդունել է չիպերի արտահանման վերահսկման օրինագծեր",
+        "summary": "Nvidia-ի հետ կապված սկանդալից հետո ԱՄՆ Կոնգրեսը նախագահի ստորագրմանն է ուղարկել չիպերի արտահանման խստացման օրինագծերի փաթեթ:",
+        "source": 11,
+        "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+        "outlet": "The Verge"
+      },
+      {
+        "headline": "OpenAI-ն և Anthropic-ը քննարկում են բացառիկ գործարքներ",
+        "summary": "Ըստ տեղեկությունների՝ ընկերությունները միլիոնավոր դոլարների գործարքներ են առաջարկում չթողարկված առաջատար AI մոդելներին բացառիկ հասանելիություն ապահովելու համար:",
+        "source": 23,
+        "link": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "OpenAI-ի GPT-Ada մոդելը լուծել է բարդ հետազոտական խնդիր",
+        "summary": "OpenAI-ի փորձագետների հայտարարությամբ՝ GPT-Ada մոդելը հաջողությամբ լուծել է մի խնդիր, որը երկար տարիներ անհասանելի է եղել մասնագետների համար:",
+        "source": 26,
+        "link": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "AI չաթբոտները սահմանափակում են անկախ անվտանգության ստուգումները",
+        "summary": "Ուսումնասիրությունը պարզել է, որ AI չաթբոտների առաջատար մատակարարները խոչընդոտներ են ստեղծում մտավոր առողջության ռիսկերի անկախ ստուգումների համար:",
+        "source": 30,
+        "link": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Proton-ը թողարկել է գաղտնիության վրա հիմնված թարգմանիչ",
+        "summary": "Proton ընկերությունը ներկայացրել է նոր AI թարգմանչական ծառայություն, որը չի պահպանում օգտատերերի բովանդակությունը և չի օգտագործում այն մոդելների ուսուցման համար:",
+        "source": 31,
+        "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+        "outlet": "TechCrunch"
       }
     ],
     "releases": [
@@ -16631,6 +16673,10 @@
       {
         "name": "Claude Sonnet 5.6",
         "note": "Anthropic-ի նոր սերնդի ԱԲ մոդել՝ լռելյայն հասանելի անվճար օգտատերերին"
+      },
+      {
+        "name": "Pi Roam",
+        "note": "Earendil-ի կողմից թողարկված բաց կոդով գործակալային օպերացիոն համակարգ"
       }
     ],
     "trending": [
