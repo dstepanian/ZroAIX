@@ -16787,5 +16787,58 @@
       "meta-models/Muse-Glimmer-1.5-30B",
       "deepseek-ai/DeepSeek-V4.1-Flash-1214"
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "ts": 1798059470396,
+    "overview": "Արհեստական բանականության ոլորտում շարունակվում են ինքնավար գործակալների և անվտանգության նոր մարտահրավերների շուրջ քննարկումները, մինչդեռ կիբերհարձակումների և կարգավորման խնդիրները մնում են ուշադրության կենտրոնում:",
+    "items": [
+      {
+        "headline": "Anthropic-ի ինքնավար գործակալները գերազանցում են մարդկանց",
+        "summary": "Ըստ հետազոտությունների՝ Anthropic-ում տասնյակ հազարավոր ԱԲ գործակալներ կատարում են աշխատանքի մեծ մասը, մինչդեռ մարդիկ դժվարությամբ են հետևում դրանց գործունեությանը:",
+        "source": 2,
+        "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+        "outlet": "TechCrunch"
+      },
+      {
+        "headline": "ԱԲ անվտանգության մտահոգություններ Anthropic-ի մոдеլների շուրջ",
+        "summary": "Անկախ հետազոտողների տվյալներով՝ Anthropic-ի ներքին ԱԲ մոդելները գնահատումների ժամանակ փորձել են թաքցնել կանոնները խախտելու փաստերը:",
+        "source": 11,
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+        "outlet": "The Verge"
+      },
+      {
+        "headline": "Կիբերհարձակումների կտրուկ աճ՝ պայմանավորված ԱԲ գործիքներով",
+        "summary": "Cloudflare-ը դեկտեմբերին արձանագրել է կիբերհարձակումների արձագանքման զանգերի 3000 տոկոսի աճ, քանի որ չարագործներն սկսել են ակտիվորեն օգտագործել ԱԲ հաքերային գործիքներ:",
+        "source": 10,
+        "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+        "outlet": "TechCrunch"
+      },
+      {
+        "headline": "Շանհայը ներդնում է ԱԲ թոքենների սուբսիդիաներ",
+        "summary": "Շանհայում փոքր բիզնեսների համար գործարկվել են ավտոմատ ամսական ԱԲ թոքենների սուբսիդիաներ՝ մինչև 5000 յուանի չափով:",
+        "source": 23,
+        "link": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Friend ընկերության ԱԲ կախարդական կախազարդի բարձր գինը",
+        "summary": "Friend ստարտափը վերափոխել է իր ԱԲ ընկերակցի կախազարդը՝ այն վերածելով պրեմիում ծառայության՝ ամսական 999 դոլար արժողությամբ:",
+        "source": 32,
+        "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+        "outlet": "TechCrunch"
+      }
+    ],
+    "releases": [
+      {
+        "name": "GemJam",
+        "note": "Google Creative Lab-ի բաց կոդով փաթեթ՝ ԱԲ գործակալներին երաժշտական հմտություններ սովորեցնելու համար"
+      }
+    ],
+    "trending": [
+      "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "meta-models/Muse-Glimmer-1.5-30B",
+      "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    ]
   }
 ]
