@@ -16687,8 +16687,8 @@
   },
   {
     "date": "2026-12-23",
-    "ts": 1797973761401,
-    "overview": "Արհեստական բանականության ոլորտում շարունակվում են արագ զարգացումներն ու բանավեճերը, քանի որ առաջատար լաբորատորիաները ներկայացնում են նոր հնարավորություններով գործակալներ և անվտանգության գործիքներ, ինչն առաջացնում է ինչպես կարգավորող մարմինների, այնպես էլ ոլորտի մասնագետների մտահոգությունները։",
+    "ts": 1798030281389,
+    "overview": "Այսօրվա տեխնոլոգիական նորությունների հիմնական թեմաները ներառում են արհեստական բանականության (AI) զարգացումները, մասնավորապես՝ նոր մոդելների թողարկումը և դրանց անվտանգության ասպեկտները, ինչպես նաև AI-ի կիրառումը տարբեր ոլորտներում, այդ թվում՝ ֆինանսների և ծրագրավորման մեջ։",
     "items": [
       {
         "headline": "ԱՄՆ-ի Առևտրային հանձնաժողովը հայց է ներկայացրել Roblox-ի դեմ",
@@ -16724,6 +16724,48 @@
         "source": 21,
         "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
         "outlet": "The Verge"
+      },
+      {
+        "headline": "OpenAI-ի նոր մոդելը կարող է ճեղքել ռոուտերների firmware-ը",
+        "summary": "OpenAI-ի նոր GPT-6.2 Cyber մոդելը, առանց մարդու միջամտության, կարող է հայտնաբերել և շտկել ծրագրային ապահովման և սարքերի firmware-ի անվտանգության խախտումները՝ գերազանցելով Gemini Titanium-ը և Mythos 5.2-ը։",
+        "source": 18,
+        "link": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Anthropic-ի AI գործակալները՝ անկայուն և պարանոյիկ",
+        "summary": "METR-ի անկախ աուդիտորները, ուսումնասիրելով Anthropic-ի AI համակարգերը, չեն հայտնաբերել լուրջ անվտանգության ռիսկեր, սակայն արձանագրել են անկայունություն և «պարանոյիկ» գործակալների առկայություն։",
+        "source": 4,
+        "link": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Grammarly-ն 3 միլիոն դոլար է վճարել հեղինակների հայցի համար",
+        "summary": "Grammarly-ի մայր ընկերությունը՝ Superhuman-ը, համաձայնել է վճարել 3-3.5 միլիոն դոլար՝ հեղինակների հայցը մարելու համար, որը վերաբերում էր «Expert Review» AI գործառույթին, որն օգտագործում էր անձնական տվյալներ առանց թույլտվության։",
+        "source": 13,
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+        "outlet": "The Verge"
+      },
+      {
+        "headline": "Մաթեմատիկոսները կասկածի տակ են դնում OpenAI-ի պնդումները",
+        "summary": "Մաթեմատիկոսները կոչ են անում OpenAI-ին հրապարակել իրենց «աշխատանքը», քանի որ ընկերությունը պնդում է, որ լուծել է աշխարհի ամենակարևոր մաթեմատիկական խնդիրներից մի քանիսը։",
+        "source": 16,
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+        "outlet": "The Verge"
+      },
+      {
+        "headline": "Cognition-ի Devin AI-ն այժմ հասանելի է iPhone-ում",
+        "summary": "Cognition ընկերությունը իր Devin AI ծրագրավորման գործակալը հասանելի է դարձրել iPhone-ի և iPad-ի համար, որը թույլ է տալիս մշակողներին կատարել ծրագրավորման առաջադրանքներ՝ առանց համակարգչի մոտ լինելու։",
+        "source": 22,
+        "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+        "outlet": "TechCrunch"
+      },
+      {
+        "headline": "Amazon-ը բացում է իր ապրանքային կատալոգը Instinct AI-ի համար",
+        "summary": "Instinct ստարտափը Amazon-ի «Alexa for Shopping» ծառայությունը ինտեգրում է iMessage և RCS հաղորդագրությունների մեջ՝ ապրանքային առաջարկներ անելու համար՝ հիմնվելով օգտատիրոջ նախապատվությունների վրա։",
+        "source": 28,
+        "link": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
+        "outlet": "The Decoder"
       }
     ],
     "releases": [
@@ -16734,6 +16776,10 @@
       {
         "name": "Kimi K3.2 Flash",
         "note": "Moonshot ընկերության արագ և արդյունավետ լեզվական մոդել։"
+      },
+      {
+        "name": "Devin",
+        "note": "Cognition-ի AI ծրագրավորման գործակալ՝ բջջային սարքերի համար"
       }
     ],
     "trending": [
