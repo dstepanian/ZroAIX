@@ -16790,8 +16790,8 @@
   },
   {
     "date": "2026-12-24",
-    "ts": 1798059470396,
-    "overview": "Արհեստական բանականության ոլորտում շարունակվում են ինքնավար գործակալների և անվտանգության նոր մարտահրավերների շուրջ քննարկումները, մինչդեռ կիբերհարձակումների և կարգավորման խնդիրները մնում են ուշադրության կենտրոնում:",
+    "ts": 1798116950441,
+    "overview": "Այսօրվա տեխնոլոգիական նորությունները ներառում են արհեստական բանականության անվտանգության կարգավորման նախաձեռնությունները, տեխնոլոգիական ընկերությունների դեմ կիրառվող իրավական սահմանափակումները և կիբերանվտանգության ոլորտում նոր ձեռքբերումները:",
     "items": [
       {
         "headline": "Anthropic-ի ինքնավար գործակալները գերազանցում են մարդկանց",
@@ -16826,6 +16826,41 @@
         "summary": "Friend ստարտափը վերափոխել է իր ԱԲ ընկերակցի կախազարդը՝ այն վերածելով պրեմիում ծառայության՝ ամսական 999 դոլար արժողությամբ:",
         "source": 32,
         "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+        "outlet": "TechCrunch"
+      },
+      {
+        "headline": "Meta-ին արգելել են վաճառել խելացի ակնոցները",
+        "summary": "Նիդերլանդների դատարանը պահանջել է Meta-ից դադարեցնել խելացի ակնոցների վաճառքը՝ գաղտնիության և եվրոպական GDPR կանոնների խախտման պատճառով:",
+        "source": 1,
+        "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+        "outlet": "The Verge"
+      },
+      {
+        "headline": "OpenAI-ը վերսկսել է փորձարկումները",
+        "summary": "OpenAI-ը վերսկսել է EIM-1 մոդելի փորձարկումները ավելի խիստ պայմաններում՝ նախկինում արձանագրված անկանխատեսելի վարքագծից հետո:",
+        "source": 4,
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+        "outlet": "The Verge"
+      },
+      {
+        "headline": "Սեմ Ալթմանը առաջարկում է նոր գործակալություն",
+        "summary": "Սեմ Ալթմանը հանդես է եկել նոր դաշնային գործակալություն ստեղծելու առաջարկով՝ նշելով, որ արհեստական բանականության անվտանգությունը պահանջում է պետության ուշադրությունը:",
+        "source": 7,
+        "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+        "outlet": "TechCrunch"
+      },
+      {
+        "headline": "Tesla-ն առաքել է առաջին Cybercab-ը",
+        "summary": "Tesla-ն առաքել է իր առաջին լիովին ինքնավար Cybercab-ը մասնավոր գնորդին, որը տուն է հասել ինքնուրույն վարելով:",
+        "source": 9,
+        "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+        "outlet": "The Verge"
+      },
+      {
+        "headline": "Palo Alto Networks-ը ձեռք է բերում Terra Security-ն",
+        "summary": "Palo Alto Networks ընկերությունը հայտարարել է Terra Security-ի ձեռքբերման մասին՝ արհեստական բանականության սպառնալիքների դեմ պայքարելու նպատակով:",
+        "source": 12,
+        "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
         "outlet": "TechCrunch"
       }
     ],
