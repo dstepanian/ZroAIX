@@ -16875,5 +16875,58 @@
       "meta-models/Muse-Glimmer-1.5-30B",
       "deepseek-ai/DeepSeek-V4.1-Flash-1214"
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "ts": 1798145765781,
+    "overview": "Տեխնոլոգիական ոլորտում ուշադրության կենտրոնում են արհեստական բանականության անվտանգության կարգավորման նախաձեռնությունները, նոր մոդելների թողարկումները և մաթեմատիկական հետազոտությունների շուրջ ծագած վեճերը:",
+    "items": [
+      {
+        "headline": "Gemini Helium for cyber մոդել",
+        "summary": "Google-ը ներկայացրել է կիբերպաշտպանությանը միտված Gemini Helium for cyber նոր արհեստական բանականության մոդելը:",
+        "source": 9,
+        "link": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "OpenAI-ը հանդես է գալիս վերահսկողությամբ",
+        "summary": "OpenAI-ի ղեկավար Սեմ Ալթմանը կոչ է անում ստեղծել դաշնային գործակալություն՝ ամենահզոր արհեստական բանականության համակարգերը վերահսկելու համար:",
+        "source": 13,
+        "link": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Մաթեմատիկոսների բոյկոտի կոչ",
+        "summary": "Մաթեմատիկոսները բոյկոտի կոչ են անում Anthropic-ի հետազոտողին՝ ենթադրյալ պատմական ապացույցների և Lean կոդի հետ կապված վեճի ֆոնին:",
+        "source": 14,
+        "link": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Meta-ի փաստաթղթերը հրապարակվել են",
+        "summary": "Հայցի շրջանակում հրապարակված փաստաթղթերը ցույց են տալիս, որ Meta-ի աշխատակիցները գիտակցել են AI-ի պատճառով հրատարակիչների տրաֆիկի հնարավոր նվազման մասին:",
+        "source": 6,
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+        "outlet": "The Verge"
+      },
+      {
+        "headline": "SpaceX-ի պարզաբանումը Սթարլինքի մասին",
+        "summary": "Ինչպես հաղորդվում է, SpaceX-ը պարզաբանել է Ուկրաինայում Starlink ծառայության արագության միտումնավոր սահմանափակումը՝ չարաշահումները կանխելու նպատակով:",
+        "source": 17,
+        "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+        "outlet": "The Verge"
+      }
+    ],
+    "releases": [
+      {
+        "name": "Gemini Helium for cyber",
+        "note": "Կիբերպաշտպանության համար նախատեսված արհեստական բանականության մոդել"
+      }
+    ],
+    "trending": [
+      "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "meta-models/Muse-Glimmer-1.5-30B",
+      "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    ]
   }
 ]
