@@ -16878,8 +16878,8 @@
   },
   {
     "date": "2026-12-25",
-    "ts": 1798145765781,
-    "overview": "Տեխնոլոգիական ոլորտում ուշադրության կենտրոնում են արհեստական բանականության անվտանգության կարգավորման նախաձեռնությունները, նոր մոդելների թողարկումները և մաթեմատիկական հետազոտությունների շուրջ ծագած վեճերը:",
+    "ts": 1798202835639,
+    "overview": "Վերջին շրջանում արհեստական բանականության ոլորտում հիմնական միտումները վերաբերում են ավտոնոմ գործակալների հնարավորությունների սահմանափակումներին, նոր ծրագրային թարմացումներին և արտադրողականության գործիքների ինտեգրմանը:",
     "items": [
       {
         "headline": "Gemini Helium for cyber մոդել",
@@ -16915,17 +16915,49 @@
         "source": 17,
         "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
         "outlet": "The Verge"
+      },
+      {
+        "headline": "AI գործակալները դժվարանում են տեսանյութերից ֆայլեր ստեղծելիս",
+        "summary": "Alibaba-ի հետազոտությունները ցույց են տալիս, որ նույնիսկ լավագույն AI գործակալները դեռևս չեն կարողանում հուսալիորեն վերածել հանդիպումների տեսանյութերը պատրաստի ֆայլերի խմբագրումների։",
+        "source": 4,
+        "link": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Google DeepMind-ի նոր թեստը գնահատել է AI գործակալներին",
+        "summary": "Google DeepMind-ի MultiVerse բենչմարկի համաձայն՝ նույնիսկ առաջատար AI գործակալները բաց են թողնում առօրյա առաջադրանքների մոտ մեկ երրորդը, քանի որ չեն հարցնում օգտատերերին անհրաժեշտ տեղեկությունները։",
+        "source": 7,
+        "link": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Rabbit R1-ը ստացել է OS3 ծրագրային թարմացումը",
+        "summary": "Rabbit ընկերությունը թողարկել է OS3 «գործակալային օպերացիոն համակարգը» R1 սարքի համար, ինչը նպատակ ունի բարելավելու նախկինում թույլ արդյունքներ գրանցած սարքավորման աշխատանքը։",
+        "source": 10,
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+        "outlet": "The Verge"
+      },
+      {
+        "headline": "Things հավելվածն այժմ աշխատում է ChatGPT-ի հետ",
+        "summary": "Things հայտնի առաջադրանքների կառավարման հավելվածն այժմ ինտեգրվել է ChatGPT-ի և Claude-ի հետ՝ թույլ տալով օգտատերերին ձայնային կամ տեքստային հրամաններով կառավարել իրենց գրաֆիկը։",
+        "source": 14,
+        "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+        "outlet": "TechCrunch"
       }
     ],
     "releases": [
       {
         "name": "Gemini Helium for cyber",
         "note": "Կիբերպաշտպանության համար նախատեսված արհեստական բանականության մոդել"
+      },
+      {
+        "name": "OS3",
+        "note": "Գործակալային օպերացիոն համակարգ Rabbit R1 սարքի համար"
       }
     ],
     "trending": [
-      "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "meta-models/Muse-Glimmer-1.5-30B",
+      "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "deepseek-ai/DeepSeek-V4.1-Flash-1214"
     ]
   }
