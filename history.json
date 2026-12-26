@@ -16963,8 +16963,8 @@
   },
   {
     "date": "2026-12-26",
-    "ts": 1798232352968,
-    "overview": "Տեխնոլոգիական ոլորտում ուշադրության կենտրոնում են արհեստական բանականության գործիքների նոր զարգացումները, իրավական սահմանափակումները և տվյալների անվտանգության խնդիրները:",
+    "ts": 1798286663925,
+    "overview": "Վերջին 24 ժամվա ընթացքում արհեստական բանականության ոլորտում գրանցվել են նոր մոเดելների թողարկումներ, հետազոտություններ կեղծ մեջբերումների և անվտանգության սահմանափակումների խնդիրների վերաբերյալ, ինչպես նաև տեխնոլոգիական նորարարություններ:",
     "items": [
       {
         "headline": "FlashCUA-ն համակարգչային գործակալների համար",
@@ -17000,6 +17000,41 @@
         "source": 11,
         "link": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
         "outlet": "The Decoder"
+      },
+      {
+        "headline": "Կեղծ մեջբերումներ գիտական ​​հոդվածներում",
+        "summary": "Nature-ի հետազոտության համաձայն՝ լեզվական մոդելները 2025 թվականին գիտական ​​աշխատանքներում ստեղծել են ավելի քան 100,000 կեղծ մեջբերում, որոնց մոտ կեսը չի նկատվել գրախոսության ընթացքում:",
+        "source": 2,
+        "link": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Alibaba-ի HappyShrimp 2.0 երաժշտական ​​մոդել",
+        "summary": "Alibaba ընկերությունը թողարկել է HappyShrimp 2.0 ԱԲ երաժշտական ​​մոդելը, որը կարող է նմանակել երգիչների ձայներն ու շեշտադրությունը և ստեղծել մինչև տասը րոպե տևողությամբ երգեր:",
+        "source": 3,
+        "link": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Claude Opus 5.6-ի անվտանգության չափազանց խիստ կանոնները",
+        "summary": "Հետազոտողների համաձայն՝ Claude Opus 5.6 մոդելը անվտանգության կանոններին հետևելու պատճառով լռելյայն հեռացրել է սպիտակուցային հաջորդականությունները ուսուցման տվյալներից:",
+        "source": 5,
+        "link": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "ԱԲ գործակալների փորձարկում ծրագրային ապահովման կլոնավորման համար",
+        "summary": "ProgramBench Pro փորձարկման շրջանակներում արհեստական բանականության գործակալները գնահատվել են առանց սկզբնական կոդի հայտնի բաց կոդով հավելվածները վերստեղծելու ունակության համար:",
+        "source": 7,
+        "link": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Alibaba-ի Qwen մոդելի նեյրոնների կրճատում",
+        "summary": "Հետազոտողները հաջողությամբ առանձնացրել են Alibaba-ի Qwen մոդելի տրամաբանական միջուկը՝ հեռացնելով նեյրոնների 97 տոկոսը, ինչը թույլ կտա հզոր մոդելներ գործարկել տեղային սարքերում:",
+        "source": 8,
+        "link": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+        "outlet": "The Decoder"
       }
     ],
     "releases": [
@@ -17010,12 +17045,20 @@
       {
         "name": "nano-code2video",
         "note": "Կոդը խմբագրվող եռաչափ տեսարանների վերածող բաց կոդով գործակալ"
+      },
+      {
+        "name": "HappyShrimp 2.0",
+        "note": "Ձայներ նմանակող և երաժշտություն ստեղծող ԱԲ մոդել"
+      },
+      {
+        "name": "Hy4.1 Flash",
+        "note": "Գրասենյակային աշխատանքների համար նախատեսված բաց կոդով մոդել"
       }
     ],
     "trending": [
       "meta-models/Muse-Glimmer-1.5-30B",
       "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+      "zai-org/GLM-5.4"
     ]
   }
 ]
