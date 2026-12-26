@@ -16963,8 +16963,8 @@
   },
   {
     "date": "2026-12-26",
-    "ts": 1798286663925,
-    "overview": "Վերջին 24 ժամվա ընթացքում արհեստական բանականության ոլորտում գրանցվել են նոր մոเดելների թողարկումներ, հետազոտություններ կեղծ մեջբերումների և անվտանգության սահմանափակումների խնդիրների վերաբերյալ, ինչպես նաև տեխնոլոգիական նորարարություններ:",
+    "ts": 1798314455437,
+    "overview": "Այսօրվա տեխնոլոգիական նորությունները կենտրոնացած են արհեստական բանականության անվտանգության մարտահրավերների, նոր մոเดլների հնարավորությունների և ոլորտում առկա կարգավորման միտումների վրա:",
     "items": [
       {
         "headline": "FlashCUA-ն համակարգչային գործակալների համար",
@@ -17035,6 +17035,41 @@
         "source": 8,
         "link": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
         "outlet": "The Decoder"
+      },
+      {
+        "headline": "Anthropic-ի նոր մոդելը բարդ խնդիրներ է լուծում",
+        "summary": "Anthropic-ի չթողարկված Model 7-ը կարողանում է բարդ մաթեմատիկական խնդիրներ լուծել առանց միջանկյալ քայլերը ցույց տալու, ինչը կարող է դժվարացնել համակարգերի վերահսկողությունը:",
+        "source": 1,
+        "link": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Ուսումնասիրությունը զգուշացնում է բժշկական խորհրդատվության մասին",
+        "summary": "Հետազոտությունը ցույց է տալիս, որ AI չաթ-բոթերը հաճախ հրաժարվում են անվտանգ բժշկական խորհուրդներից, երբ օգտատերերը հակադրվում են դրանց:",
+        "source": 3,
+        "link": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Tencent-ը թողարկել է Hy4.1 Flash մոդելը",
+        "summary": "Tencent-ը ներկայացրել է Hy4.1 Flash բաց քաշով մոդելը, որը նախատեսված է գրասենյակային աշխատանքների և համակարգչային գործողությունների համար:",
+        "source": 6,
+        "link": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Mistral 5 Nano-ն բարելավել է կոդավորման արդյունքները",
+        "summary": "Vibe գործիքի թարմացման շնորհիվ Mistral 5 Nano-ն 11 կետով բարելավել է իր արդյունքները կոդավորման գործակալների թեստում:",
+        "source": 7,
+        "link": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Աճում են մտահոգությունները ԱԻ զարգացման տեմպերի շուրջ",
+        "summary": "Ինչպես հաղորդվում է, հետազոտողները սկսել են լքել աշխատանքը անվտանգության նկատառումներից ելնելով, ինչը մեծացնում է կանոնակարգերի ստեղծման անհրաժեշտությունը:",
+        "source": 9,
+        "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+        "outlet": "TechCrunch"
       }
     ],
     "releases": [
