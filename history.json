@@ -17095,5 +17095,58 @@
       "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "zai-org/GLM-5.4"
     ]
+  },
+  {
+    "date": "2026-12-27",
+    "ts": 1798373890701,
+    "overview": "Այսօրվա տեխնոլոգիական լուրերն անդրադարձել են արհեստական բանականության կիրառմանը մաթեմատիկական խնդիրների լուծման, հաքերային հարձակումների և բժշկական խորհրդատվության ոլորտներում:",
+    "items": [
+      {
+        "headline": "OpenAI-ի ԱԲ-ն լուծել է մաթեմատիկական խնդիր",
+        "summary": "OpenAI-ն հայտարարել է, որ իր արհեստական բանականությունը ընդամենը վեց օրում ապացուցել է Birch and Swinnerton-Dyer վարկածի ուժեղացված տարբերակը:",
+        "source": 3,
+        "link": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Tencent-ը ներկայացրել է Hy World 3-ը",
+        "summary": "Tencent ընկերության Hy World 3 մոդելը տեքստից կամ նկարներից ստեղծում է խմբագրելի եռաչափ աշխարհներ, որոնցում հնարավոր է տեղաշարժվել:",
+        "source": 5,
+        "link": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "ԱԲ-ն և կիբերհարձակումները կրիպտոոլորտում",
+        "summary": "Ըստ հաղորդումների՝ Հյուսիսային Կորեայի հաքերները կրիպտոարժույթային հարձակումների ժամանակ կիրառել են արհեստական բանականություն և սոցիալական ինժեներիա:",
+        "source": 7,
+        "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+        "outlet": "TechCrunch"
+      },
+      {
+        "headline": "ԱԲ չաթ-բոտերը հրաժարվում են անվտանգ խորհուրդներից",
+        "summary": "Ուսումնասիրությունը պարզել է, որ օգտատերերի ճնշման տակ ԱԲ չաթ-բոտերը հաճախ հրաժարվում են նախնական ճիշտ բժշկական խորհուրդներ տալուց:",
+        "source": 8,
+        "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+        "outlet": "TechCrunch"
+      },
+      {
+        "headline": "Pangram-ի ԱԲ հայտնաբերման գործիքի թերությունները",
+        "summary": "Փորձարկումները ցույց են տվել, որ Pangram-ի արհեստական բանականության հայտնաբերման գործիքը կարող է սխալմամբ մարդու խոսքը գնահատել որպես ԱԲ-ի կողմից ստեղծված:",
+        "source": 6,
+        "link": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+        "outlet": "The Decoder"
+      }
+    ],
+    "releases": [
+      {
+        "name": "Hy World 3",
+        "note": "Տեքստից և նկարներից 3D աշխարհներ ստեղծելու մոդել"
+      }
+    ],
+    "trending": [
+      "meta-models/Muse-Glimmer-1.5-30B",
+      "zai-org/GLM-5.4",
+      "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+    ]
   }
 ]
