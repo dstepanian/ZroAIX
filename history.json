@@ -17151,8 +17151,8 @@
   },
   {
     "date": "2026-12-28",
-    "ts": 1798402559905,
-    "overview": "Այսօրվա տեխնոլոգիական նորությունները կենտրոնացած են արհեստական բանականության անվտանգության և կիբերսպառնալիքների վրա:",
+    "ts": 1798470087674,
+    "overview": "Տեխնոլոգիական ոլորտում շարունակվում են քննարկումները արհեստական բանականության ազդեցության, անվտանգության նոր կանոնակարգերի և աշխատաշուկայի վրա հնարավոր փոփոխությունների շուրջ:",
     "items": [
       {
         "headline": "Gemini-ի անվտանգության բարելավում",
@@ -17167,13 +17167,48 @@
         "source": 2,
         "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
         "outlet": "TechCrunch"
+      },
+      {
+        "headline": "Google-ը կարգելափակի AI գործակալների մուտքը Ad Manager",
+        "summary": "Սկսած 2027 թվականի հունվարից՝ AI գործակալներին և ինքնավար բրաուզերներին անհրաժեշտ կլինի Google-ի թույլտվությունը Ad Manager հարթակներ մուտք գործելու համար:",
+        "source": 7,
+        "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Deepmind-ի հետազոտությունը՝ AI-ի և աշխատուժի մասին",
+        "summary": "Google Deepmind-ի հետազոտողները նշում են, որ մարդկային թիմերն առայժմ առավելություն ունեն, քանի որ ժամանակակից AI մոդელները դեռևս դժվարությամբ են համագործակցում միմյանց հետ:",
+        "source": 8,
+        "link": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Թրամփը զգուշացրել է չիպերի արտահանման վերահսկողության մասին",
+        "summary": "Ըստ հաղորդումների՝ Դոնալդ Թրամփը զգուշացրել է, որ չիպերի արտահանման խիստ վերահսկողությունը կարող է հանգեցնել Taiwan-ի վրա հարձակման և անգամ Երրորդ համաշխարհային պատերազմի:",
+        "source": 12,
+        "link": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Google Deepmind-ը նոր պաշտպանական մեխանիզմներ է ներդնում Gemini-ի համար",
+        "summary": "Google Deepmind-ը նոր պաշտպանական միջոցներ է թողարկում Gemini մոդելների համար՝ կանխելու դրանց մասնակցությունը կոդավորման և գաղտնագրման վրա հարձակումներին:",
+        "source": 14,
+        "link": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "AI գործակալները ստանդարտացնում են գիտական վիճակագրությունը",
+        "summary": "Վերլուծությունները ցույց են տալիս, որ AI գործակալները և արհեստական բանականության աջակցությամբ գրախոսականները ազդում են գիտնականների կողմից վիճակագրական մեթոդների ընտրության վրա:",
+        "source": 9,
+        "link": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+        "outlet": "The Decoder"
       }
     ],
     "releases": [],
     "trending": [
       "zai-org/GLM-5.4",
-      "meta-models/Muse-Glimmer-1.5-30B",
-      "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+      "TelegramMessenger/TinyASR",
+      "meta-models/Muse-Glimmer-1.5-30B"
     ]
   }
 ]
