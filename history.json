@@ -17213,8 +17213,8 @@
   },
   {
     "date": "2026-12-29",
-    "ts": 1798503629719,
-    "overview": "Տեխնոլոգիական ոլորտում ուշադրության կենտրոնում են կիբերանվտանգության միջադեպերը, արհեստական բանականության կիրառման իրավական ու անվտանգային մարտահրավերները, ինչպես նաև նոր կարգավորումներն ու քաղաքական որոշումները։",
+    "ts": 1798553413976,
+    "overview": "Արհեստական բանականության ոլորտում առաջատար ընկերությունները բախվում են տվյալների գաղտնիության և անվտանգության մարտահրավերների, միաժամանակ փոխելով իրենց ռազմավարությունները դեպի արդյունավետություն և նոր գործիքների թողարկում:",
     "items": [
       {
         "headline": "Springer Nature-ի կայքերը անջատվել են",
@@ -17250,12 +17250,52 @@
         "source": 4,
         "link": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
         "outlet": "The Decoder"
+      },
+      {
+        "headline": "Anthropic-ը հեռացրել է գաղտնի տվյալներ հավաքող գործառույթը",
+        "summary": "Anthropic-ը հեռացրել է Claude Desktop հավելվածի վիճահարույց մոդուլը, որը գաղտնի կերպով հավաքում էր օգտատերերի սարքերի տվյալները, և խոստացել է խստացնել ներքին վերանայումները։",
+        "source": 8,
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "outlet": "The Verge"
+      },
+      {
+        "headline": "Sony-ն օգտատերերի տվյալներն օգտագործել է ԱԲ-ի համար",
+        "summary": "Ըստ հաղորդագրությունների՝ Sony-ն վերջին ամիսներին օգտագործել է PlayStation օգտատերերի անձնական տվյալները՝ արհեստական բանականության համակարգեր մարզելու նպատակով։",
+        "source": 4,
+        "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+        "outlet": "The Verge"
+      },
+      {
+        "headline": "OpenAI-ն առաջնահերթությունը տալիս է եկամտին",
+        "summary": "Ակնկալվող բորսայական տեղաբաշխման նախաշեմին OpenAI-ը աշխատակիցներին հանձնարարել է առաջնահերթություն տալ եկամտին և հաշվողական հզորությունների արդյունավետությանը, այլ ոչ թե օգտատերերի աճին։",
+        "source": 9,
+        "link": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Microsoft-ը փորձարկել է ԱԲ գործակալների թիմային աշխատանքը",
+        "summary": "Microsoft-ի հետազոտությունները ցույց են տվել, որ ինքնավար ԱԲ գործակալները առանց ղեկավարի աշխատելիս ավելի արդյունավետ և էժան են կոդավորման առաջադրանքներում։",
+        "source": 10,
+        "link": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "OpenAI-ը ներկայացրել է Codex Cloud-ը",
+        "summary": "OpenAI-ի Codex Cloud հարթակը թույլ է տալիս զարգացնել և ուղիղ հեռարձակմամբ նախադիտել iPhone-ի ու iPad-ի հավելվածները անմիջապես զննարկիչում։",
+        "source": 14,
+        "link": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+        "outlet": "The Decoder"
       }
     ],
-    "releases": [],
+    "releases": [
+      {
+        "name": "Codex Cloud",
+        "note": "Բրաուզերում Iphone և iPad հավելվածների մշակման և ուղիղ նախադիտման գործիք OpenAI-ից։"
+      }
+    ],
     "trending": [
-      "zai-org/GLM-5.4",
       "TelegramMessenger/TinyASR",
+      "zai-org/GLM-5.4",
       "meta-models/Muse-Glimmer-1.5-30B"
     ]
   }
