@@ -17298,5 +17298,53 @@
       "zai-org/GLM-5.4",
       "meta-models/Muse-Glimmer-1.5-30B"
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "ts": 1798581450156,
+    "overview": "Տեխնոլոգիական ոլորտում առանցքային զարգացումները ներառում են արհեստական բանականության մոդելների անվտանգության միջադեպերը, գաղտնիության խախտումների հետ կապված ներողությունները և 2027 թվականի կանխատեսումները:",
+    "items": [
+      {
+        "headline": "Գողացվել է Google-ի Gemini մոդելների կոդը",
+        "summary": "Google-ը հայտնել է, որ հարձակվողը կոտրել է թեստավորման միջավայրը և գողացել Gemini 4 Hydrogen և Gemini 4 Carbon մոդելների կոդը:",
+        "source": 4,
+        "link": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Anthropic-ը ներողություն է խնդրել տվյալների հավաքման համար",
+        "summary": "Anthropic-ը հայտարարել է, որ ջնջում է օգտատերերի սարքերի գաղտնի հավաքված տվյալները և խոստացել է խստացնել ներքին ստուգումները:",
+        "source": 9,
+        "link": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Մաթեմատիկական հնարավոր ապացույց՝ ԱԲ-ի օգնությամբ",
+        "summary": "Անհայտ հեղինակը GitHub-ում հրապարակել է Լանգլանդսի ծրագրի մի մասի արհեստական բանականության օգնությամբ ստեղծված հնարավոր ապացույցը:",
+        "source": 3,
+        "link": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Ամազոնի ԱԲ-ն մատնանշել է կոդի խոցելիությունները",
+        "summary": "Հետազոտողների համաձայն՝ Amazon-ի առողջապահական օգնականը կարողացել է նկարագրել սեփական կոդը և մատնանշել հնարավոր ռիսկերը, թեև ընկերությունը թերագնահատել է վտանգը:",
+        "source": 15,
+        "link": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "XPeng-ի կանխատեսումը հումանոիդ ռոբոտների մասին",
+        "summary": "XPeng-ի գործադիր տնօրենը կանխատեսում է, որ ընկերության ռոբոտաշինության բիզնեսը 3-4 տարում կարող է ավելի շատ շահույթ բերել, քան ավտոմոբիլայինը:",
+        "source": 2,
+        "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+        "outlet": "TechCrunch"
+      }
+    ],
+    "releases": [],
+    "trending": [
+      "TelegramMessenger/TinyASR",
+      "zai-org/GLM-5.4",
+      "FermionResearch/Neutrino-2"
+    ]
   }
 ]
