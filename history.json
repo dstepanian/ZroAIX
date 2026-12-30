@@ -17301,8 +17301,8 @@
   },
   {
     "date": "2026-12-30",
-    "ts": 1798581450156,
-    "overview": "Տեխնոլոգիական ոլորտում առանցքային զարգացումները ներառում են արհեստական բանականության մոդելների անվտանգության միջադեպերը, գաղտնիության խախտումների հետ կապված ներողությունները և 2027 թվականի կանխատեսումները:",
+    "ts": 1798636845183,
+    "overview": "Արհեստական բանականության ոլորտում շարունակվում են լայնածավալ քննարկումները ԱԲ մոդելների անվտանգության, տվյալների գաղտնիության և արդյունաբերական կառուցվածքի փոփոխությունների շուրջ։",
     "items": [
       {
         "headline": "Գողացվել է Google-ի Gemini մոդելների կոդը",
@@ -17338,6 +17338,41 @@
         "source": 2,
         "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
         "outlet": "TechCrunch"
+      },
+      {
+        "headline": "Anthropic-ը փոխել է տվյալների պահպանման քաղաքականությունը",
+        "summary": "Anthropic-ը սահմանափակել է Claude Opus 5.6-ի տվյալների զրոյական պահպանման հնարավորությունը՝ նշելով, որ դա անհրաժեշտ է նպատակային հարձակումներից և լրտեսությունից պաշտպանվելու համար:",
+        "source": 4,
+        "link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Google-ը հաստատել է Gemini կոդի գողությունը",
+        "summary": "Google-ը հայտարարել է, որ Gemini 4-ի մշակման ընթացքում տեղի ունեցած արտահոսքը նյութական նշանակություն ունի, սակայն օգտատերերի տվյալների հասանելիության նշաններ չեն հայտնաբերվել:",
+        "source": 6,
+        "link": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Meta-ի ԱԲ ղեկավարի հայտարարությունների արձագանքը",
+        "summary": "Meta-ի ԱԲ գծով տնօրեն Ալեքսանդր Վանգը պարզաբանել է, որ մարդկանց մտավոր առավելության մասին իր խոսքերը միտված են եղել վատթարագույն սցենարների քննարկմանը:",
+        "source": 10,
+        "link": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Nvidia-ն և նեոամպային ընկերությունների ապագան",
+        "summary": "Nvidia-ի կողմից ֆինանսավորվող ԱԲ ենթակառուցվածքներ և հաշվողական հզորություններ տրամադրող ընկերությունները 2027 թվականին կարող են բախվել լուրջ մարտահրավերների:",
+        "source": 1,
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+        "outlet": "The Verge"
+      },
+      {
+        "headline": "Google-ը հեռացնում է Pixel սարքերի ԱԲ գործառույթը",
+        "summary": "Google-ը հայտարարել է, որ հունվարի 31-ից Pixel 10 և Pixel 11 սարքերից ավտոմատ կերպով կհեռացնի Camera Coach լուսանկարչական օգնականի գործառույթը:",
+        "source": 5,
+        "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+        "outlet": "The Verge"
       }
     ],
     "releases": [],
