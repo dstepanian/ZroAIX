@@ -17469,5 +17469,39 @@
       "openbmb/MiniCPM-o-5_5",
       "FermionResearch/Neutrino-2"
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "ts": 1798753108200,
+    "overview": "Այսօրվա տեխնոլոգիական նորությունները կենտրոնացած են արհեստական բանականության կիրառման նոր սահմանների, մաթեմատիկական հայտնագործությունների և էներգետիկայի ոլորտում առաջացող մարտահրավերների վրա:",
+    "items": [
+      {
+        "headline": "ԱԲ-ն մաթեմատիկայում և հետազոտական ճգնաժամը",
+        "summary": "Claude մոդելի միջոցով մաթեմատիկական բարդ հնարավորությունների բացահայտումը նոր քննարկումներ է առաջացրել հետազոտական ապագայի վերաբերյալ:",
+        "source": 4,
+        "link": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "ԱԲ տվյալների կենտրոնների էներգակիրների խնդիրը",
+        "summary": "Meta-ի նոր տվյալների կենտրոնի էներգետիկ կարիքները մտահոգություններ են առաջացրել տեղական էլեկտրաէներգիայի սակագների և նոր գործարանների կառուցման վերաբերյալ:",
+        "source": 6,
+        "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+        "outlet": "The Verge"
+      },
+      {
+        "headline": "ԱԲ-ն ստեղծում է նոր տիպի մաթեմատիկա",
+        "summary": "Հաղորդվում է, że արհեստական բանականությունը մշակում է մաթեմատիկական նոր գաղափարներ, որոնք զարմացնում են նույնիսկ փորձագետներին:",
+        "source": 1,
+        "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+        "outlet": "TechCrunch"
+      }
+    ],
+    "releases": [],
+    "trending": [
+      "TelegramMessenger/TinyASR",
+      "openbmb/MiniCPM-o-5_5",
+      "Qwen/Qwen4-35B-A3B"
+    ]
   }
 ]
