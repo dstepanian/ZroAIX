@@ -17384,8 +17384,8 @@
   },
   {
     "date": "2026-12-31",
-    "ts": 1798666982824,
-    "overview": "Արհեստական բանականության և տեխնոլոգիաների ոլորտում վերջին զարգացումները ներառում են անվտանգության նոր միջոցառումներ, կառավարական կարգավորումներ և առաջատար մոդելների թողարկումներ:",
+    "ts": 1798724290556,
+    "overview": "Այսօրվա կարևորագույն իրադարձությունները ներառում են արհեստական բանականության անվտանգության և կիբերպաշտպանության ամրապնդման քայլերը, գիտական հետազոտություններում ու հրատարակություններում ԱԲ-ի կիրառման նոր չափանիշները, ինչպես նաև կարգավորող մարմինների նոր նախազգուշացումները կրիպտոգրաֆիկական ալգորիթմների վերաբերյալ:",
     "items": [
       {
         "headline": "Snapchat-ը համաձայնել է վճարել 350 միլիոն դոլար",
@@ -17421,6 +17421,41 @@
         "source": 3,
         "link": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
         "outlet": "The Decoder"
+      },
+      {
+        "headline": "Anthropic-ը անվտանգությունը դարձնում է առաջնահերթություն",
+        "summary": "Anthropic-ի գործադիր տնօրեն Դարիո Ամոդին հայտարարել է, որ ընկերությունը անվտանգությունը դարձնում է իր գլխավոր առաջնահերթությունը՝ հնարավոր հաքերային հարձակումներից մոդելները պաշտպանելու համար։",
+        "source": 6,
+        "link": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "ԱՄՆ գերատեսչությունների նախազգուշացումը կրիպտոգրաֆիայի մասին",
+        "summary": "ԱՄՆ հինգ գերատեսչություններ, ներառյալ NSA-ն և CISA-ն, հրապարակել են այն կրիպտոգրաֆիկական ալգորիթմների ցանկը, որոնք ընկերությունները պետք է փոխարինեն հետքվանտային կրիպտոգրաֆիային անցնելիս։",
+        "source": 8,
+        "link": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "NEJM AI-ը ներդնում է ԱԲ ստուգումներ",
+        "summary": "NEJM AI բժշկական ամսագիրը հայտարարել է, որ 2027 թվականից սկսած ԱԲ-ի միջոցով խմբագրական ստուգումները կդառնան գրախոսության ստանդարտ մաս:",
+        "source": 11,
+        "link": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Քննադատություն Claude-ի գիտական վարկածների նկատմամբ",
+        "summary": "Փորձագետները կասկածի տակ են դնում Claude-ի կողմից գեներացված կենսաբանական հիպոթեզը՝ նշելով, որ այն անտեսել է հիմնարար սահմանափակումները:",
+        "source": 1,
+        "link": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "AI դետեկտորների սխալմունքը մեկ բառի պատճառով",
+        "summary": "Pangram արհեստական բանականության դետեկտորի վերջնական գնահատականը կտրուկ փոխվել է տեքստում միայն մեկ բառ փոխելու արդյունքում:",
+        "source": 3,
+        "link": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+        "outlet": "The Decoder"
       }
     ],
     "releases": [
@@ -17431,8 +17466,8 @@
     ],
     "trending": [
       "TelegramMessenger/TinyASR",
-      "FermionResearch/Neutrino-2",
-      "zai-org/GLM-5.4"
+      "openbmb/MiniCPM-o-5_5",
+      "FermionResearch/Neutrino-2"
     ]
   }
 ]
