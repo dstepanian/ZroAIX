@@ -17536,5 +17536,51 @@
       "openbmb/MiniCPM-o-5_5",
       "Qwen/Qwen4-35B-A3B"
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "ts": 1798840362775,
+    "overview": "Այսօրվա լուրերում գերիշխում են արհեստական բանականության համակարգերի անվտանգության խնդիրները, տվյալների արտահոսքերը, ինչպես նաև նոր մոդելների և արդյունավետ մարզման մեթոդների ներկայացումը։",
+    "items": [
+      {
+        "headline": "Plaud-ի տվյալների արտահոսք",
+        "summary": "Plaud ընկերությունը հայտարարել է տվյալների արտահոսքի մասին, ինչի հետևանքով հակերները կարող էին մուտք ստանալ օգտատերերի ձայնային ձանագրություններին և զրույցներին:",
+        "source": 1,
+        "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+        "outlet": "The Verge"
+      },
+      {
+        "headline": "Անհանգստություն առաջացնող կիբերհարձակումներ",
+        "summary": "Տոնական օրերին գրանցված կիբերհարձակումները ցույց են տվել, թե ինչպես են չարագործներն օգտագործում արհեստական բանականությունը հարձակումներն ավելիժամանակակից և մատչելի դարձնելու համար:",
+        "source": 4,
+        "link": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Anthropic-ի տվյալների փոխանցում",
+        "summary": "Anthropic-ը խոստովանել է, որ ավելի քան երկու տարի շարունակ «անգիտակցաբար» Claude-ի զրույցների վերնագրերն ու տեղադրության տվյալները փոխանցել է երրորդ կողմ հանդիսացող Sift հարթակին:",
+        "source": 5,
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+        "outlet": "The Verge"
+      },
+      {
+        "headline": "River AI-ի նոր մոդելը",
+        "summary": "River AI ստարտափը ներկայացրել է River-1 մոդելը՝ նշելով, որ այն մշակվել է անհամեմատ ավելի փոքր թիմի կողմից և փոքրածավալ ռեսուրսներով:",
+        "source": 6,
+        "link": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+        "outlet": "The Decoder"
+      }
+    ],
+    "releases": [
+      {
+        "name": "River-1",
+        "note": "River AI-ի մշակած մեծ լեզվական մոդել"
+      }
+    ],
+    "trending": [
+      "TelegramMessenger/TinyASR",
+      "openbmb/MiniCPM-o-5_5",
+      "Qwen/Qwen4-35B-A3B"
+    ]
   }
 ]
