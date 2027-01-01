@@ -17472,8 +17472,8 @@
   },
   {
     "date": "2027-01-01",
-    "ts": 1798753108200,
-    "overview": "Այսօրվա տեխնոլոգիական նորությունները կենտրոնացած են արհեստական բանականության կիրառման նոր սահմանների, մաթեմատիկական հայտնագործությունների և էներգետիկայի ոլորտում առաջացող մարտահրավերների վրա:",
+    "ts": 1798812432478,
+    "overview": "Այսօրվա տեխնոլոգիական լուրերը կենտրոնացած են արհեստական բանականության նոր մոդելների թողարկումների, գաղտնիության հետ կապված միջադեպերի և ոլորտի կարգավորումների վրա:",
     "items": [
       {
         "headline": "ԱԲ-ն մաթեմատիկայում և հետազոտական ճգնաժամը",
@@ -17495,9 +17495,42 @@
         "source": 1,
         "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
         "outlet": "TechCrunch"
+      },
+      {
+        "headline": "Grok 5-ի բետա տարբերակի թողարկումը",
+        "summary": "SpaceXSI-ը գործարկել է Grok 5-ը բետա տարբերակով՝ նպատակ ունենալով նվազեցնել բացը OpenAI-ի և Anthropic-ի միջև:",
+        "source": 2,
+        "link": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "OpenAI-ի աշխատասեղանի հավելվածի տվյալների արտահոսք",
+        "summary": "OpenAI-ի աշխատասեղանի հավելվածը տեղական կոդ էր ուղարկում սերվերներ՝ չնայած օգտատերերի գաղտնիության հրաժարման կարգավորումներին:",
+        "source": 7,
+        "link": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "Anthropic-ի երկրորդ տվյալների արտահոսքը",
+        "summary": "Anthropic-ը հայտնել է Claude-ի տվյալների երկրորդ արտահոսքի մասին, որը կապված է եղել խարդախության հայտնաբերման Sift վաճառողի հետ:",
+        "source": 8,
+        "link": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+        "outlet": "The Decoder"
+      },
+      {
+        "headline": "ԱԲ-ի նոր օրենսդրական սահմանափակումներ",
+        "summary": "ԱՄՆ-ի շատ նահանգներում ուժի մեջ են մտել արհեստական բանականության և սոցիալական ցանցերի նոր կանոններ՝ ուղղված անվտանգության և թափանցիկության ապահովմանը:",
+        "source": 3,
+        "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+        "outlet": "The Verge"
       }
     ],
-    "releases": [],
+    "releases": [
+      {
+        "name": "Grok 5",
+        "note": "SpaceX-ի նոր ֆլագմանային ԱԲ մոդել"
+      }
+    ],
     "trending": [
       "TelegramMessenger/TinyASR",
       "openbmb/MiniCPM-o-5_5",
