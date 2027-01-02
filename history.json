@@ -17539,8 +17539,8 @@
   },
   {
     "date": "2027-01-02",
-    "ts": 1798840362775,
-    "overview": "Այսօրվա լուրերում գերիշխում են արհեստական բանականության համակարգերի անվտանգության խնդիրները, տվյալների արտահոսքերը, ինչպես նաև նոր մոդելների և արդյունավետ մարզման մեթոդների ներկայացումը։",
+    "ts": 1798893976868,
+    "overview": "Այսօրվա տեխնոլոգիական նորությունները կենտրոնացած են սարքերի գների բարձրացման, հեղինակային իրավունքի ժամկետների լրացման և գալիք CES 2027 ցուցահանդեսի սպասումների վրա:",
     "items": [
       {
         "headline": "Plaud-ի տվյալների արտահոսք",
@@ -17569,6 +17569,27 @@
         "source": 6,
         "link": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
         "outlet": "The Decoder"
+      },
+      {
+        "headline": "Google-ը բարձրացնում է Pixel 11-ի գները",
+        "summary": "Google-ը բարձրացրել է Pixel 11 սարքերի գները մինչև 350 դոլարով՝ առավելագույնը ազդելով Pixel 11 Pro մոդելների վրա:",
+        "source": 3,
+        "link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+        "outlet": "The Verge"
+      },
+      {
+        "headline": "Հայտնի դասական ֆիլմերն անցել են հանրային տիրույթ",
+        "summary": "1931 թվականի հայտնի ստեղծագործությունները, ներառյալ Dracula և Frankenstein ֆիլմերը, պաշտոնապես մտել են հանրային տիրույթ ԱՄՆ-ում:",
+        "source": 5,
+        "link": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+        "outlet": "The Verge"
+      },
+      {
+        "headline": "Սպասումներ CES 2027 տեխնոլոգիական ցուցահանդեսից",
+        "summary": "Հաջորդ շաբաթ Միացյալ Նահանգներում մեկնարկող CES 2027 ցուցահանդեսը կներկայացնի նորարարական գաջեթներ, նոութբուքեր և սարքեր արդյունաբերության առաջատարներից:",
+        "source": 6,
+        "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+        "outlet": "The Verge"
       }
     ],
     "releases": [
